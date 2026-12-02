@@ -11,10 +11,18 @@
 - Executed interaction logic against a small DOM fixture using the actual shipped JavaScript: initial six-record limit, show-all control, combined year/type filtering, title search, empty search results, accent-insensitive author search and chart series switching.
 - Generated a 1200 × 630 PNG social preview.
 
-## Pending
+## Publication and browser verification
+
+- GitHub Pages deployed the new website successfully at https://malsuar.github.io/Mario_Sucerquia/.
+- Confirmed the live English and Spanish pages in the browser.
+- Visually reviewed the desktop homepage; tested system switching, publication search and the refereed-series chart control.
+- Replaced the obsolete Jekyll Docker check with a reproducible static-site validation workflow.
+- The public site links to ORCID; the source PDF CV is not published.
+
+## Optional or unverified
 
 - Production dependency installation and Astro compilation. The terminal cannot resolve external hosts and npm is unavailable in this environment. No claim is made that an Astro build has passed.
-- Visual desktop/mobile review and browser-based accessibility checks. The local HTTP server cannot bind a port in the sandbox; the controlled browser also disallows file URLs. A dependency-free, file-friendly preview is included for manual review.
-- GitHub repository creation/push, GitHub Pages configuration and successful deployment. The browser currently has no authenticated GitHub session.
+- Mobile viewport and comprehensive browser accessibility audit remain unverified. Desktop visual review and primary interactions passed on the live site.
+- No additional repository creation or account changes are required: the existing GitHub Pages repository was updated, preserving its history.
 
-No website has been published and no changes have been made to GitHub account settings.
+GitHub source was published through the connected GitHub integration; no credentials are stored in the repository.

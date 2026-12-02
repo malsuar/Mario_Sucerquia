@@ -7,3 +7,5 @@ tmp/
 .env.*
 !.env.example
 __pycache__/
+/Curriculum_VitaeDec2026.pdf
+/Mario-Sucerquia-Website.zip
