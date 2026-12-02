@@ -1,0 +1,995 @@
+[
+  {
+    "id": "Sucerquia2026",
+    "title": "Binary tidal evolution as a sculptor of circumbinary planet architectures",
+    "year": 2026,
+    "authors": [
+      "Sucerquia, Mario",
+      "Cuello, Nicolás",
+      "Duchêne, Gaspard"
+    ],
+    "journal": "Astronomy & Astrophysics",
+    "kind": "article",
+    "topics": [
+      "multiple"
+    ],
+    "doi": "10.1051/0004-6361/202659976",
+    "arxiv": "2609.36112",
+    "adsurl": "https://scixplorer.org/abs/2026A&A...715A.238S",
+    "raw": "@ARTICLE{Sucerquia2026,\n       author = {{Sucerquia}, Mario and {Cuello}, Nicol{\\'a}s and {Duch{\\^e}ne}, Gaspard},\n        title = \"{Binary tidal evolution as a sculptor of circumbinary planet architectures}\",\n      journal = {\\aap},\n     keywords = {planets and satellites: dynamical evolution and stability, planets and satellites: general, binaries: general, Earth and Planetary Astrophysics},\n         year = 2026,\n        month = nov,\n       volume = {715},\n          eid = {A238},\n        pages = {A238},\n          doi = {10.1051/0004-6361/202659976},\narchivePrefix = {arXiv},\n       eprint = {2609.36112},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2026A&A...715A.238S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Gianuzzi2026",
+    "title": "Circumbinary planets in coplanar triple-star systems: I. Minimum eccentricity variation region",
+    "year": 2026,
+    "authors": [
+      "Gianuzzi, Emmanuel",
+      "Sucerquia, Mario",
+      "Cuello, Nicolás",
+      "Giuppone, Cristian"
+    ],
+    "journal": "Astronomy & Astrophysics",
+    "kind": "article",
+    "topics": [
+      "multiple"
+    ],
+    "doi": "10.1051/0004-6361/202661948",
+    "arxiv": "2609.04450",
+    "adsurl": "https://scixplorer.org/abs/2026A&A...714A.231G",
+    "raw": "@ARTICLE{Gianuzzi2026,\n       author = {{Gianuzzi}, Emmanuel and {Sucerquia}, Mario and {Cuello}, Nicol{\\'a}s and {Giuppone}, Cristian},\n        title = \"{Circumbinary planets in coplanar triple-star systems: I. Minimum eccentricity variation region}\",\n      journal = {\\aap},\n     keywords = {methods: numerical, planets and satellites: dynamical evolution and stability, planet--star interactions, Earth and Planetary Astrophysics},\n         year = 2026,\n        month = oct,\n       volume = {714},\n          eid = {A231},\n        pages = {A231},\n          doi = {10.1051/0004-6361/202661948},\narchivePrefix = {arXiv},\n       eprint = {2609.04450},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2026A&A...714A.231G},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Montesinos2026a",
+    "title": "Observational signatures of planetary tidal disruption events around solar-mass stars",
+    "year": 2026,
+    "authors": [
+      "Montesinos, Matías",
+      "Nayakshin, Sergei",
+      "Elbakyan, Vardan",
+      "Guo, Zhen",
+      "Sucerquia, Mario",
+      "Bayo, Amelia",
+      "Zhu, Zhaohuan"
+    ],
+    "journal": "Astronomy & Astrophysics",
+    "kind": "article",
+    "topics": [
+      "dynamics"
+    ],
+    "doi": "10.1051/0004-6361/202558389",
+    "arxiv": "2601.12501",
+    "adsurl": "https://scixplorer.org/abs/2026A&A...707A.222M",
+    "raw": "@ARTICLE{Montesinos2026a,\n       author = {{Montesinos}, Mat{\\'\\i}as and {Nayakshin}, Sergei and {Elbakyan}, Vardan and {Guo}, Zhen and {Sucerquia}, Mario and {Bayo}, Amelia and {Zhu}, Zhaohuan},\n        title = \"{Observational signatures of planetary tidal disruption events around solar-mass stars}\",\n      journal = {\\aap},\n     keywords = {interplanetary medium, planets and satellites: dynamical evolution and stability, planets and satellites: formation planets and satellites: gaseous planets, planets and satellites: physical evolution, circumstellar matter, Earth and Planetary Astrophysics},\n         year = 2026,\n        month = mar,\n       volume = {707},\n          eid = {A222},\n        pages = {A222},\n          doi = {10.1051/0004-6361/202558389},\narchivePrefix = {arXiv},\n       eprint = {2601.12501},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2026A&A...707A.222M},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Grane2026a",
+    "title": "Stability of circumbinary planets: The role of binary properties and migration scenarios",
+    "year": 2026,
+    "authors": [
+      "Grane, Romain",
+      "Cuello, Nicolás",
+      "Sucerquia, Mario",
+      "Gianuzzi, Emmanuel",
+      "Ávila-Bravo, Milenne",
+      "Charalambous, Carolina",
+      "Triaud, Amaury H. M. J."
+    ],
+    "journal": "Astronomy & Astrophysics",
+    "kind": "article",
+    "topics": [
+      "multiple"
+    ],
+    "doi": "10.1051/0004-6361/202660738",
+    "arxiv": "2609.05134",
+    "adsurl": "https://scixplorer.org/abs/2026A&A...714A.411G",
+    "raw": "@ARTICLE{Grane2026a,\n       author = {{Grane}, Romain and {Cuello}, Nicol{\\'a}s and {Sucerquia}, Mario and {Gianuzzi}, Emmanuel and {{\\'A}vila-Bravo}, Milenne and {Charalambous}, Carolina and {Triaud}, Amaury H.~M.~J.},\n        title = \"{Stability of circumbinary planets: The role of binary properties and migration scenarios}\",\n      journal = {\\aap},\n     keywords = {methods: numerical, planets and satellites: dynamical evolution and stability, planet-disk interactions, binaries: general, Earth and Planetary Astrophysics},\n         year = 2026,\n        month = oct,\n       volume = {714},\n          eid = {A411},\n        pages = {A411},\n          doi = {10.1051/0004-6361/202660738},\narchivePrefix = {arXiv},\n       eprint = {2609.05134},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2026A&A...714A.411G},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Grane2026b",
+    "title": "Stability of circumbinary multi-planet systems",
+    "year": 2026,
+    "authors": [
+      "Grane, Romain",
+      "Cuello, Nicolás.",
+      "Sucerquia, Mario",
+      "Gianuzzi, Emmanuel",
+      "Ávila-Bravo, Milenne",
+      "Charalambous, Carolina",
+      "Triaud, Amaury H. M. J."
+    ],
+    "journal": "Europlanet Science Congress 2026",
+    "kind": "conference",
+    "topics": [
+      "multiple"
+    ],
+    "doi": "10.5194/epsc2026-1072",
+    "arxiv": "",
+    "adsurl": "https://scixplorer.org/abs/2026epsc.conf.1072G",
+    "raw": "@INPROCEEDINGS{Grane2026b,\n       author = {{Grane}, Romain and {Cuello}, Nicol{\\'a}s. and {Sucerquia}, Mario and {Gianuzzi}, Emmanuel and {{\\'A}vila-Bravo}, Milenne and {Charalambous}, Carolina and {Triaud}, Amaury H.~M.~J.},\n        title = \"{Stability of circumbinary multi-planet systems}\",\n    booktitle = {Europlanet Science Congress 2026},\n         year = 2026,\n        month = sep,\n    publisher = {Copernicus},\n        pages = {1072},\n          doi = {10.5194/epsc2026-1072},\n       adsurl = {https://scixplorer.org/abs/2026epsc.conf.1072G},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Montesinos2026b",
+    "title": "Three-Dimensional Modeling of Supersonic Gas Accretion and Ionized Envelope Dynamics in Jupiter-like Planets",
+    "year": 2026,
+    "authors": [
+      "Montesinos, M.",
+      "Garrido-Deutelmoser, J.",
+      "Cuello, N.",
+      "Cuadra, J.",
+      "Bayo, A.",
+      "Olofsson, J.",
+      "Schreiber, M. R.",
+      "Sucerquia, M.",
+      "Ronco, M. P.",
+      "Guilera, O. M."
+    ],
+    "journal": "Revista Mexicana de Astronomia y Astrofisica Conference Series",
+    "kind": "conference",
+    "topics": [
+      "dynamics"
+    ],
+    "doi": "10.22201/ia.14052059p.2026.60.71",
+    "arxiv": "",
+    "adsurl": "https://scixplorer.org/abs/2026RMxAC..60...71M",
+    "raw": "@INPROCEEDINGS{Montesinos2026b,\n       author = {{Montesinos}, M. and {Garrido-Deutelmoser}, J. and {Cuello}, N. and {Cuadra}, J. and {Bayo}, A. and {Olofsson}, J. and {Schreiber}, M.~R. and {Sucerquia}, M. and {Ronco}, M.~P. and {Guilera}, O.~M.},\n        title = \"{Three-Dimensional Modeling of Supersonic Gas Accretion and Ionized Envelope Dynamics in Jupiter-like Planets}\",\n    booktitle = {Revista Mexicana de Astronomia y Astrofisica Conference Series},\n         year = 2026,\n       series = {Revista Mexicana de Astronomia y Astrofisica Conference Series},\n       volume = {60},\n        month = apr,\n    publisher = {UNAM},\n          eid = {71},\n        pages = {71},\n          doi = {10.22201/ia.14052059p.2026.60.71},\n       adsurl = {https://scixplorer.org/abs/2026RMxAC..60...71M},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Veenstra2025",
+    "title": "A general polarimetric model for transiting and nontransiting ringed exoplanets",
+    "year": 2025,
+    "authors": [
+      "Veenstra, Allard K.",
+      "Zuluaga, Jorge I.",
+      "Alvarado-Montes, Jaime A.",
+      "Sucerquia, Mario",
+      "Stam, Daphne M."
+    ],
+    "journal": "Astronomy & Astrophysics",
+    "kind": "article",
+    "topics": [
+      "rings"
+    ],
+    "doi": "10.1051/0004-6361/202347194",
+    "arxiv": "2404.16606",
+    "adsurl": "https://scixplorer.org/abs/2025A&A...693A.310V",
+    "raw": "@ARTICLE{Veenstra2025,\n       author = {{Veenstra}, Allard K. and {Zuluaga}, Jorge I. and {Alvarado-Montes}, Jaime A. and {Sucerquia}, Mario and {Stam}, Daphne M.},\n        title = \"{A general polarimetric model for transiting and nontransiting ringed exoplanets}\",\n      journal = {\\aap},\n     keywords = {polarization, methods: numerical, planets and satellites: rings, Astrophysics - Earth and Planetary Astrophysics, Astrophysics - Instrumentation and Methods for Astrophysics},\n         year = 2025,\n        month = jan,\n       volume = {693},\n          eid = {A310},\n        pages = {A310},\n          doi = {10.1051/0004-6361/202347194},\narchivePrefix = {arXiv},\n       eprint = {2404.16606},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2025A&A...693A.310V},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Sucerquia2025b",
+    "title": "Extreme exomoons in WASP-49 Ab: Dynamics and detectability",
+    "year": 2025,
+    "authors": [
+      "Sucerquia, Mario",
+      "Cuello, Nicolás"
+    ],
+    "journal": "Astronomy & Astrophysics",
+    "kind": "article",
+    "topics": [
+      "moons"
+    ],
+    "doi": "10.1051/0004-6361/202452968",
+    "arxiv": "2501.05866",
+    "adsurl": "https://scixplorer.org/abs/2025A&A...694L...8S",
+    "raw": "@ARTICLE{Sucerquia2025b,\n       author = {{Sucerquia}, Mario and {Cuello}, Nicol{\\'a}s},\n        title = \"{Extreme exomoons in WASP-49 Ab: Dynamics and detectability}\",\n      journal = {\\aap},\n     keywords = {planets and satellites: detection, planets and satellites: dynamical evolution and stability, stars: individual: WASP-49, Astrophysics - Earth and Planetary Astrophysics},\n         year = 2025,\n        month = feb,\n       volume = {694},\n          eid = {L8},\n        pages = {L8},\n          doi = {10.1051/0004-6361/202452968},\narchivePrefix = {arXiv},\n       eprint = {2501.05866},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2025A&A...694L...8S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Montesinos2025",
+    "title": "Ionized Envelopes Around Protoplanets and the Role of Radiative Feedback in Gas Accretion",
+    "year": 2025,
+    "authors": [
+      "Montesinos, Matías",
+      "Garrido-Deutelmoser, Juan",
+      "Cuadra, Jorge",
+      "Sucerquia, Mario",
+      "Cuello, Nicolás",
+      "Schreiber, Matthias R.",
+      "Ronco, María Paula",
+      "Guilera, Octavio M."
+    ],
+    "journal": "The Astrophysical Journal",
+    "kind": "article",
+    "topics": [
+      "dynamics"
+    ],
+    "doi": "10.3847/1538-4357/adc392",
+    "arxiv": "2503.15256",
+    "adsurl": "https://scixplorer.org/abs/2025ApJ...985...36M",
+    "raw": "@ARTICLE{Montesinos2025,\n       author = {{Montesinos}, Mat{\\'\\i}as and {Garrido-Deutelmoser}, Juan and {Cuadra}, Jorge and {Sucerquia}, Mario and {Cuello}, Nicol{\\'a}s and {Schreiber}, Matthias R. and {Ronco}, Mar{\\'\\i}a Paula and {Guilera}, Octavio M.},\n        title = \"{Ionized Envelopes Around Protoplanets and the Role of Radiative Feedback in Gas Accretion}\",\n      journal = {\\apj},\n     keywords = {Protoplanetary disks, Planet formation, Radiative processes, Shocks, Astrophysics - Earth and Planetary Astrophysics},\n         year = 2025,\n        month = may,\n       volume = {985},\n       number = {1},\n          eid = {36},\n        pages = {36},\n          doi = {10.3847/1538-4357/adc392},\narchivePrefix = {arXiv},\n       eprint = {2503.15256},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2025ApJ...985...36M},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Alvarado-Montes2025",
+    "title": "Orbital Decay of the Ultra-hot Jupiter TOI-2109b: Tidal Constraints and Transit-timing Analysis",
+    "year": 2025,
+    "authors": [
+      "Alvarado-Montes, Jaime A.",
+      "Sucerquia, Mario",
+      "Zuluaga, Jorge I.",
+      "Schwab, Christian"
+    ],
+    "journal": "The Astrophysical Journal",
+    "kind": "article",
+    "topics": [
+      "dynamics"
+    ],
+    "doi": "10.3847/1538-4357/ade057",
+    "arxiv": "2505.18941",
+    "adsurl": "https://scixplorer.org/abs/2025ApJ...988...66A",
+    "raw": "@ARTICLE{Alvarado-Montes2025,\n       author = {{Alvarado-Montes}, Jaime A. and {Sucerquia}, Mario and {Zuluaga}, Jorge I. and {Schwab}, Christian},\n        title = \"{Orbital Decay of the Ultra-hot Jupiter TOI-2109b: Tidal Constraints and Transit-timing Analysis}\",\n      journal = {\\apj},\n     keywords = {Hot Jupiters, Tidal friction, Tidal interaction, Exoplanet astronomy, Transit timing variation method, Earth and Planetary Astrophysics, Solar and Stellar Astrophysics},\n         year = 2025,\n        month = jul,\n       volume = {988},\n       number = {1},\n          eid = {66},\n        pages = {66},\n          doi = {10.3847/1538-4357/ade057},\narchivePrefix = {arXiv},\n       eprint = {2505.18941},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2025ApJ...988...66A},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Zuniga-Fernandez2025a",
+    "title": "Two warm Earth-sized exoplanets and an Earth-sized candidate in the M5V-M6V binary system TOI-2267",
+    "year": 2025,
+    "authors": [
+      "Zúñiga-Fernández, S.",
+      "Pozuelos, F. J.",
+      "Dévora-Pajares, M.",
+      "Cuello, N.",
+      "Greklek-McKeon, M.",
+      "Stassun, K. G.",
+      "Van Grootel, V.",
+      "Rojas-Ayala, B.",
+      "Korth, J.",
+      "Günther, M. N.",
+      "Burgasser, A. J.",
+      "Hsu, C.",
+      "Rackham, B. V.",
+      "Barkaoui, K.",
+      "Timmermans, M.",
+      "Cadieux, C.",
+      "Alonso, R.",
+      "Strakhov, I. A.",
+      "Howell, S. B.",
+      "Littlefield, C.",
+      "Furlan, E.",
+      "Amado, P. J.",
+      "Jenkins, J. M.",
+      "Twicken, J. D.",
+      "Sucerquia, M.",
+      "Davis, Y. T.",
+      "Schanche, N.",
+      "Collins, K. A.",
+      "Burdanov, A.",
+      "Davoudi, F.",
+      "Demory, B.-O.",
+      "Delrez, L.",
+      "Dransfield, G.",
+      "Ducrot, E.",
+      "Garcia, L. J.",
+      "Gillon, M.",
+      "Gómez Maqueo Chew, Y.",
+      "Janó Muñoz, C.",
+      "Jehin, E.",
+      "Murray, C. A.",
+      "Niraula, P.",
+      "Pedersen, P. P.",
+      "Queloz, D.",
+      "Rebolo-López, R.",
+      "Scott, M. G.",
+      "Sebastian, D.",
+      "Hooton, M. J.",
+      "Thompson, S. J.",
+      "Triaud, A. H. M. J.",
+      "de Wit, J.",
+      "Ghachoui, M.",
+      "Benkhaldoun, Z.",
+      "Doyon, R.",
+      "Lafrenière, D.",
+      "Casanova, V.",
+      "Sota, A.",
+      "Plauchu-Frayn, I.",
+      "Khandelwal, A.",
+      "Zong Lang, F.",
+      "Schroffenegger, U.",
+      "Wampfler, S.",
+      "Lendl, M.",
+      "Schwarz, R. P.",
+      "Murgas, F.",
+      "Palle, E.",
+      "Parviainen, H."
+    ],
+    "journal": "Astronomy & Astrophysics",
+    "kind": "article",
+    "topics": [
+      "multiple"
+    ],
+    "doi": "10.1051/0004-6361/202554419",
+    "arxiv": "2508.14176",
+    "adsurl": "https://scixplorer.org/abs/2025A&A...702A..85Z",
+    "raw": "@ARTICLE{Zuniga-Fernandez2025a,\n       author = {{Z{\\'u}{\\~n}iga-Fern{\\'a}ndez}, S. and {Pozuelos}, F.~J. and {D{\\'e}vora-Pajares}, M. and {Cuello}, N. and {Greklek-McKeon}, M. and {Stassun}, K.~G. and {Van Grootel}, V. and {Rojas-Ayala}, B. and {Korth}, J. and {G{\\\"u}nther}, M.~N. and {Burgasser}, A.~J. and {Hsu}, C. and {Rackham}, B.~V. and {Barkaoui}, K. and {Timmermans}, M. and {Cadieux}, C. and {Alonso}, R. and {Strakhov}, I.~A. and {Howell}, S.~B. and {Littlefield}, C. and {Furlan}, E. and {Amado}, P.~J. and {Jenkins}, J.~M. and {Twicken}, J.~D. and {Sucerquia}, M. and {Davis}, Y.~T. and {Schanche}, N. and {Collins}, K.~A. and {Burdanov}, A. and {Davoudi}, F. and {Demory}, B.-O. and {Delrez}, L. and {Dransfield}, G. and {Ducrot}, E. and {Garcia}, L.~J. and {Gillon}, M. and {G{\\'o}mez Maqueo Chew}, Y. and {Jan{\\'o} Mu{\\~n}oz}, C. and {Jehin}, E. and {Murray}, C.~A. and {Niraula}, P. and {Pedersen}, P.~P. and {Queloz}, D. and {Rebolo-L{\\'o}pez}, R. and {Scott}, M.~G. and {Sebastian}, D. and {Hooton}, M.~J. and {Thompson}, S.~J. and {Triaud}, A.~H.~M.~J. and {de Wit}, J. and {Ghachoui}, M. and {Benkhaldoun}, Z. and {Doyon}, R. and {Lafreni{\\`e}re}, D. and {Casanova}, V. and {Sota}, A. and {Plauchu-Frayn}, I. and {Khandelwal}, A. and {Zong Lang}, F. and {Schroffenegger}, U. and {Wampfler}, S. and {Lendl}, M. and {Schwarz}, R.~P. and {Murgas}, F. and {Palle}, E. and {Parviainen}, H.},\n        title = \"{Two warm Earth-sized exoplanets and an Earth-sized candidate in the M5V-M6V binary system TOI-2267}\",\n      journal = {\\aap},\n     keywords = {techniques: photometric, planets and satellites: detection, planets and satellites: terrestrial planets, binaries: close, stars: individual: TOI-2267, Earth and Planetary Astrophysics, Solar and Stellar Astrophysics},\n         year = 2025,\n        month = oct,\n       volume = {702},\n          eid = {A85},\n        pages = {A85},\n          doi = {10.1051/0004-6361/202554419},\narchivePrefix = {arXiv},\n       eprint = {2508.14176},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2025A&A...702A..85Z},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Sucerquia2025a",
+    "title": "Volatile enrichment in low-mass planets as signatures of past planetary disruption",
+    "year": 2025,
+    "authors": [
+      "Sucerquia, Mario",
+      "Montesinos, Matías",
+      "Agudelo, Ana M.",
+      "Cuello, Nicolás"
+    ],
+    "journal": "Astronomy & Astrophysics",
+    "kind": "article",
+    "topics": [
+      "dynamics"
+    ],
+    "doi": "10.1051/0004-6361/202555923",
+    "arxiv": "2507.11693",
+    "adsurl": "https://scixplorer.org/abs/2025A&A...700L..14S",
+    "raw": "@ARTICLE{Sucerquia2025a,\n       author = {{Sucerquia}, Mario and {Montesinos}, Mat{\\'\\i}as and {Agudelo}, Ana M. and {Cuello}, Nicol{\\'a}s},\n        title = \"{Volatile enrichment in low-mass planets as signatures of past planetary disruption}\",\n      journal = {\\aap},\n     keywords = {planets and satellites: atmospheres, planets and satellites: dynamical evolution and stability, planet-star interactions, Earth and Planetary Astrophysics},\n         year = 2025,\n        month = aug,\n       volume = {700},\n          eid = {L14},\n        pages = {L14},\n          doi = {10.1051/0004-6361/202555923},\narchivePrefix = {arXiv},\n       eprint = {2507.11693},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2025A&A...700L..14S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Zuniga-Fernandez2025b",
+    "title": "VizieR Online Data Catalog: TOI-2267 light curves (Zuniga-Fernandez+, 2025)",
+    "year": 2025,
+    "authors": [
+      "Zuniga-Fernandez, S.",
+      "Pozuelos, F. J.",
+      "Devora-Pajares, M.",
+      "Cuello, N.",
+      "Greklek-McKeon, M.",
+      "Stassun, K. G.",
+      "Van Grootel, V.",
+      "Rojas-Ayala, B.",
+      "Korth, J.",
+      "Guenther, M. N.",
+      "Burgasser, A. J.",
+      "Hsu, C.",
+      "Rackham, B. V.",
+      "Barkaoui, K.",
+      "Timmermans, M.",
+      "Cadieux, C.",
+      "Alonso, R.",
+      "Strakhov, I. A.",
+      "Howell, S. B.",
+      "Littlefield, C.",
+      "Furlan, E.",
+      "Amado, P. J.",
+      "Jenkins, J. M.",
+      "Twicken, J. D.",
+      "Sucerquia, M.",
+      "Davis, Y. T.",
+      "Schanche, N.",
+      "Collins, K. A.",
+      "Burdanov, A.",
+      "Davoudi, F.",
+      "Demory, B.-O.",
+      "Delrez, L.",
+      "Dransfield, G.",
+      "Ducrot, E.",
+      "Garcia, L. J.",
+      "Gillon, M.",
+      "Gomez Maqueo Chew, Y.",
+      "Jano Munoz, C.",
+      "Jehin, E.",
+      "Murray, C. A.",
+      "Niraula, P.",
+      "Pedersen, P. P.",
+      "Queloz, D.",
+      "Rebolo-Lopez, R.",
+      "Scott, M. G.",
+      "Sebastian, D.",
+      "Hooton, M. J.",
+      "Thompson, S. J.",
+      "Triaud, A. H. M. J.",
+      "de Wit, J.",
+      "Ghachoui, M.",
+      "Benkhaldoun, Z.",
+      "Doyon, R.",
+      "Lafreniere, D.",
+      "Casanova, V.",
+      "Sota, A.",
+      "Plauchu-Frayn, I.",
+      "Khandelwal, A.",
+      "Zong, Lang F.",
+      "Schroffenegger, U.",
+      "Wampfler, S.",
+      "Lendl, M.",
+      "Schwarz, R. P.",
+      "Murgas, F.",
+      "Palle, E.",
+      "Parviainen, H."
+    ],
+    "journal": "CDS",
+    "kind": "dataset",
+    "topics": [
+      "dynamics"
+    ],
+    "doi": "",
+    "arxiv": "",
+    "adsurl": "https://scixplorer.org/abs/2025yCat..37020085Z",
+    "raw": "@dataset{Zuniga-Fernandez2025b,\n       author = {{Zuniga-Fernandez}, S. and {Pozuelos}, F.~J. and {Devora-Pajares}, M. and {Cuello}, N. and {Greklek-McKeon}, M. and {Stassun}, K.~G. and {Van Grootel}, V. and {Rojas-Ayala}, B. and {Korth}, J. and {Guenther}, M.~N. and {Burgasser}, A.~J. and {Hsu}, C. and {Rackham}, B.~V. and {Barkaoui}, K. and {Timmermans}, M. and {Cadieux}, C. and {Alonso}, R. and {Strakhov}, I.~A. and {Howell}, S.~B. and {Littlefield}, C. and {Furlan}, E. and {Amado}, P.~J. and {Jenkins}, J.~M. and {Twicken}, J.~D. and {Sucerquia}, M. and {Davis}, Y.~T. and {Schanche}, N. and {Collins}, K.~A. and {Burdanov}, A. and {Davoudi}, F. and {Demory}, B.-O. and {Delrez}, L. and {Dransfield}, G. and {Ducrot}, E. and {Garcia}, L.~J. and {Gillon}, M. and {Gomez Maqueo Chew}, Y. and {Jano Munoz}, C. and {Jehin}, E. and {Murray}, C.~A. and {Niraula}, P. and {Pedersen}, P.~P. and {Queloz}, D. and {Rebolo-Lopez}, R. and {Scott}, M.~G. and {Sebastian}, D. and {Hooton}, M.~J. and {Thompson}, S.~J. and {Triaud}, A.~H.~M.~J. and {de Wit}, J. and {Ghachoui}, M. and {Benkhaldoun}, Z. and {Doyon}, R. and {Lafreniere}, D. and {Casanova}, V. and {Sota}, A. and {Plauchu-Frayn}, I. and {Khandelwal}, A. and {Zong}, Lang F. and {Schroffenegger}, U. and {Wampfler}, S. and {Lendl}, M. and {Schwarz}, R.~P. and {Murgas}, F. and {Palle}, E. and {Parviainen}, H.},\n        title = \"{VizieR Online Data Catalog: TOI-2267 light curves (Zuniga-Fernandez+, 2025)}\",\n howpublished = {VizieR On-line Data Catalog: J/A+A/702/A85. Originally published in: 2025A\\&A...702A..85Z},\n         year = 2025,\n        month = oct,\n          eid = {J/A+A/702/A85},\n    publisher = {CDS},\n       adsurl = {https://scixplorer.org/abs/2025yCat..37020085Z},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Cuello2024a",
+    "title": "Alpha Centauri: Disc Dynamics, Planet Stability, Detectability",
+    "year": 2024,
+    "authors": [
+      "Cuello, Nicolás",
+      "Sucerquia, Mario"
+    ],
+    "journal": "Universe",
+    "kind": "article",
+    "topics": [
+      "multiple"
+    ],
+    "doi": "10.3390/universe10020064",
+    "arxiv": "2401.16003",
+    "adsurl": "https://scixplorer.org/abs/2024Univ...10...64C",
+    "raw": "@ARTICLE{Cuello2024a,\n       author = {{Cuello}, Nicol{\\'a}s and {Sucerquia}, Mario},\n        title = \"{Alpha Centauri: Disc Dynamics, Planet Stability, Detectability}\",\n      journal = {Universe},\n     keywords = {Alpha Centauri, binary stars, protoplanetary discs, hydrodynamics, N-body integrations, exoplanets, celestial mechanics, stability, radial velocity, habitability, Astrophysics - Earth and Planetary Astrophysics, Astrophysics - Solar and Stellar Astrophysics},\n         year = 2024,\n        month = jan,\n       volume = {10},\n       number = {2},\n          eid = {64},\n        pages = {64},\n          doi = {10.3390/universe10020064},\narchivePrefix = {arXiv},\n       eprint = {2401.16003},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2024Univ...10...64C},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Sucerquia2024",
+    "title": "The missing rings around Solar System moons",
+    "year": 2024,
+    "authors": [
+      "Sucerquia, Mario",
+      "Alvarado-Montes, Jaime A.",
+      "Zuluaga, Jorge I.",
+      "Cuello, Nicolás",
+      "Cuadra, Jorge",
+      "Montesinos, Matías"
+    ],
+    "journal": "Astronomy & Astrophysics",
+    "kind": "article",
+    "topics": [
+      "moons",
+      "rings"
+    ],
+    "doi": "10.1051/0004-6361/202449453",
+    "arxiv": "2408.10643",
+    "adsurl": "https://scixplorer.org/abs/2024A&A...691A..74S",
+    "raw": "@ARTICLE{Sucerquia2024,\n       author = {{Sucerquia}, Mario and {Alvarado-Montes}, Jaime A. and {Zuluaga}, Jorge I. and {Cuello}, Nicol{\\'a}s and {Cuadra}, Jorge and {Montesinos}, Mat{\\'\\i}as},\n        title = \"{The missing rings around Solar System moons}\",\n      journal = {\\aap},\n     keywords = {methods: numerical, planets and satellites: dynamical evolution and stability, planets and satellites: rings, Astrophysics - Earth and Planetary Astrophysics},\n         year = 2024,\n        month = nov,\n       volume = {691},\n          eid = {A74},\n        pages = {A74},\n          doi = {10.1051/0004-6361/202449453},\narchivePrefix = {arXiv},\n       eprint = {2408.10643},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2024A&A...691A..74S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Cuello2024b",
+    "title": "Correction: Cuello, N.; Sucerquia, M. Alpha Centauri: Disc Dynamics, Planet Stability, Detectability. Universe 2024, 10, 64",
+    "year": 2024,
+    "authors": [
+      "Cuello, Nicolás",
+      "Sucerquia, Mario"
+    ],
+    "journal": "Universe",
+    "kind": "correction",
+    "topics": [
+      "multiple"
+    ],
+    "doi": "10.3390/universe10030120",
+    "arxiv": "",
+    "adsurl": "https://scixplorer.org/abs/2024Univ...10..120C",
+    "raw": "@ARTICLE{Cuello2024b,\n       author = {{Cuello}, Nicol{\\'a}s and {Sucerquia}, Mario},\n        title = \"{Correction: Cuello, N.; Sucerquia, M. Alpha Centauri: Disc Dynamics, Planet Stability, Detectability. Universe 2024, 10, 64}\",\n      journal = {Universe},\n         year = 2024,\n        month = mar,\n       volume = {10},\n       number = {3},\n          eid = {120},\n        pages = {120},\n          doi = {10.3390/universe10030120},\n       adsurl = {https://scixplorer.org/abs/2024Univ...10..120C},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Sucerquia2022",
+    "title": "Cronomoons: origin, dynamics, and light-curve features of ringed exomoons",
+    "year": 2022,
+    "authors": [
+      "Sucerquia, Mario",
+      "Alvarado-Montes, Jaime A.",
+      "Bayo, Amelia",
+      "Cuadra, Jorge",
+      "Cuello, Nicolás",
+      "Giuppone, Cristian A.",
+      "Montesinos, Matías",
+      "Olofsson, J.",
+      "Schwab, Christian",
+      "Spitler, Lee",
+      "Zuluaga, Jorge I."
+    ],
+    "journal": "MNRAS",
+    "kind": "article",
+    "topics": [
+      "moons",
+      "rings"
+    ],
+    "doi": "10.1093/mnras/stab3531",
+    "arxiv": "2112.02687",
+    "adsurl": "https://scixplorer.org/abs/2022MNRAS.512.1032S",
+    "raw": "@ARTICLE{Sucerquia2022,\n       author = {{Sucerquia}, Mario and {Alvarado-Montes}, Jaime A. and {Bayo}, Amelia and {Cuadra}, Jorge and {Cuello}, Nicol{\\'a}s and {Giuppone}, Cristian A. and {Montesinos}, Mat{\\'\\i}as and {Olofsson}, J. and {Schwab}, Christian and {Spitler}, Lee and {Zuluaga}, Jorge I.},\n        title = \"{Cronomoons: origin, dynamics, and light-curve features of ringed exomoons}\",\n      journal = {\\mnras},\n     keywords = {methods: analytical, techniques: photometric, planets and satellites: detection, planets and satellites: dynamical evolution and stability, planets and satellites: rings, Astrophysics - Earth and Planetary Astrophysics},\n         year = 2022,\n        month = may,\n       volume = {512},\n       number = {1},\n        pages = {1032-1044},\n          doi = {10.1093/mnras/stab3531},\narchivePrefix = {arXiv},\n       eprint = {2112.02687},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2022MNRAS.512.1032S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Zuluaga2022a",
+    "title": "The bright side of the light curve: A general photometric model of non-transiting exorings",
+    "year": 2022,
+    "authors": [
+      "Zuluaga, J. I.",
+      "Sucerquia, M.",
+      "Alvarado-Montes, J. A."
+    ],
+    "journal": "Astronomy and Computing",
+    "kind": "article",
+    "topics": [
+      "rings"
+    ],
+    "doi": "10.1016/j.ascom.2022.100623",
+    "arxiv": "2207.08636",
+    "adsurl": "https://scixplorer.org/abs/2022A&C....4000623Z",
+    "raw": "@ARTICLE{Zuluaga2022a,\n       author = {{Zuluaga}, J.~I. and {Sucerquia}, M. and {Alvarado-Montes}, J.~A.},\n        title = \"{The bright side of the light curve: A general photometric model of non-transiting exorings}\",\n      journal = {Astronomy and Computing},\n     keywords = {Planets and satellites: rings, Techniques: photometric, Methods: numerical, Planets and satellites: detection, Astrophysics - Earth and Planetary Astrophysics, Astrophysics - Instrumentation and Methods for Astrophysics},\n         year = 2022,\n        month = jul,\n       volume = {40},\n          eid = {100623},\n        pages = {100623},\n          doi = {10.1016/j.ascom.2022.100623},\narchivePrefix = {arXiv},\n       eprint = {2207.08636},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2022A&C....4000623Z},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Zuluaga2022b",
+    "title": "Pryngles: PlanetaRY spaNGLES",
+    "year": 2022,
+    "authors": [
+      "Zuluaga, Jorge I.",
+      "Sucerquia, Mario",
+      "Alvarado-Montes, Jaime A."
+    ],
+    "journal": "",
+    "kind": "software",
+    "topics": [
+      "rings"
+    ],
+    "doi": "",
+    "arxiv": "",
+    "adsurl": "https://scixplorer.org/abs/2022ascl.soft05016Z",
+    "raw": "@software{Zuluaga2022b,\n       author = {{Zuluaga}, Jorge I. and {Sucerquia}, Mario and {Alvarado-Montes}, Jaime A.},\n        title = \"{Pryngles: PlanetaRY spaNGLES}\",\n howpublished = {Astrophysics Source Code Library, record ascl:2205.016},\n         year = 2022,\n        month = may,\n          eid = {ascl:2205.016},\narchivePrefix = {ascl},\n       eprint = {2205.016},\n       adsurl = {https://scixplorer.org/abs/2022ascl.soft05016Z},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Alvarado-Montes2021",
+    "title": "The impact of tidal friction evolution on the orbital decay of ultra-short-period planets",
+    "year": 2021,
+    "authors": [
+      "Alvarado-Montes, Jaime A.",
+      "Sucerquia, Mario",
+      "García-Carmona, Carolina",
+      "Zuluaga, Jorge I.",
+      "Spitler, Lee",
+      "Schwab, Christian"
+    ],
+    "journal": "MNRAS",
+    "kind": "article",
+    "topics": [
+      "dynamics"
+    ],
+    "doi": "10.1093/mnras/stab1081",
+    "arxiv": "2104.05967",
+    "adsurl": "https://scixplorer.org/abs/2021MNRAS.506.2247A",
+    "raw": "@ARTICLE{Alvarado-Montes2021,\n       author = {{Alvarado-Montes}, Jaime A. and {Sucerquia}, Mario and {Garc{\\'\\i}a-Carmona}, Carolina and {Zuluaga}, Jorge I. and {Spitler}, Lee and {Schwab}, Christian},\n        title = \"{The impact of tidal friction evolution on the orbital decay of ultra-short-period planets}\",\n      journal = {\\mnras},\n     keywords = {planets and satellites: dynamical evolution and stability, planets and satellites: gaseous planets, planets and satellites: physical evolution, Astrophysics - Earth and Planetary Astrophysics, Astrophysics - Solar and Stellar Astrophysics},\n         year = 2021,\n        month = sep,\n       volume = {506},\n       number = {2},\n        pages = {2247-2259},\n          doi = {10.1093/mnras/stab1081},\narchivePrefix = {arXiv},\n       eprint = {2104.05967},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2021MNRAS.506.2247A},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Sucerquia2020a",
+    "title": "Can close-in giant exoplanets preserve detectable moons?",
+    "year": 2020,
+    "authors": [
+      "Sucerquia, Mario",
+      "Ramírez, Vanesa",
+      "Alvarado-Montes, Jaime A.",
+      "Zuluaga, Jorge I."
+    ],
+    "journal": "MNRAS",
+    "kind": "article",
+    "topics": [
+      "moons"
+    ],
+    "doi": "10.1093/mnras/stz3548",
+    "arxiv": "1912.08049",
+    "adsurl": "https://scixplorer.org/abs/2020MNRAS.492.3499S",
+    "raw": "@ARTICLE{Sucerquia2020a,\n       author = {{Sucerquia}, Mario and {Ram{\\'\\i}rez}, Vanesa and {Alvarado-Montes}, Jaime A. and {Zuluaga}, Jorge I.},\n        title = \"{Can close-in giant exoplanets preserve detectable moons?}\",\n      journal = {\\mnras},\n     keywords = {techniques: photometric, planets and satellites: detection, planets and satellites: dynamical evolution and stability, Astrophysics - Earth and Planetary Astrophysics},\n         year = 2020,\n        month = mar,\n       volume = {492},\n       number = {3},\n        pages = {3499-3508},\n          doi = {10.1093/mnras/stz3548},\narchivePrefix = {arXiv},\n       eprint = {1912.08049},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2020MNRAS.492.3499S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Montesinos2020",
+    "title": "Dust trapping around Lagrangian points in protoplanetary disks",
+    "year": 2020,
+    "authors": [
+      "Montesinos, Matías",
+      "Garrido-Deutelmoser, Juan",
+      "Olofsson, Johan",
+      "Giuppone, Cristian A.",
+      "Cuadra, Jorge",
+      "Bayo, Amelia",
+      "Sucerquia, Mario",
+      "Cuello, Nicolás"
+    ],
+    "journal": "Astronomy & Astrophysics",
+    "kind": "article",
+    "topics": [
+      "dynamics"
+    ],
+    "doi": "10.1051/0004-6361/202038758",
+    "arxiv": "2009.10768",
+    "adsurl": "https://scixplorer.org/abs/2020A&A...642A.224M",
+    "raw": "@ARTICLE{Montesinos2020,\n       author = {{Montesinos}, Mat{\\'\\i}as and {Garrido-Deutelmoser}, Juan and {Olofsson}, Johan and {Giuppone}, Cristian A. and {Cuadra}, Jorge and {Bayo}, Amelia and {Sucerquia}, Mario and {Cuello}, Nicol{\\'a}s},\n        title = \"{Dust trapping around Lagrangian points in protoplanetary disks}\",\n      journal = {\\aap},\n     keywords = {planets and satellites: formation, planet-disk interactions, protoplanetary disks, Astrophysics - Earth and Planetary Astrophysics},\n         year = 2020,\n        month = oct,\n       volume = {642},\n          eid = {A224},\n        pages = {A224},\n          doi = {10.1051/0004-6361/202038758},\narchivePrefix = {arXiv},\n       eprint = {2009.10768},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2020A&A...642A.224M},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Sucerquia2020b",
+    "title": "Scattered light may reveal the existence of ringed exoplanets",
+    "year": 2020,
+    "authors": [
+      "Sucerquia, Mario",
+      "Alvarado-Montes, Jaime A.",
+      "Zuluaga, Jorge I.",
+      "Montesinos, Matías",
+      "Bayo, Amelia"
+    ],
+    "journal": "MNRAS",
+    "kind": "article",
+    "topics": [
+      "rings"
+    ],
+    "doi": "10.1093/mnrasl/slaa080",
+    "arxiv": "2004.14121",
+    "adsurl": "https://scixplorer.org/abs/2020MNRAS.496L..85S",
+    "raw": "@ARTICLE{Sucerquia2020b,\n       author = {{Sucerquia}, Mario and {Alvarado-Montes}, Jaime A. and {Zuluaga}, Jorge I. and {Montesinos}, Mat{\\'\\i}as and {Bayo}, Amelia},\n        title = \"{Scattered light may reveal the existence of ringed exoplanets}\",\n      journal = {\\mnras},\n     keywords = {methods: analytical, techniques: photometric, planets and satellites: rings, Astrophysics - Earth and Planetary Astrophysics, Astrophysics - Instrumentation and Methods for Astrophysics},\n         year = 2020,\n        month = jul,\n       volume = {496},\n       number = {1},\n        pages = {L85-L90},\n          doi = {10.1093/mnrasl/slaa080},\narchivePrefix = {arXiv},\n       eprint = {2004.14121},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2020MNRAS.496L..85S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Zuluaga2019",
+    "title": "Can we predict the impact conditions of metre-sized meteoroids?",
+    "year": 2019,
+    "authors": [
+      "Zuluaga, Jorge I.",
+      "Cuartas-Restrepo, Pablo A.",
+      "Ospina, Jonathan",
+      "Sucerquia, Mario"
+    ],
+    "journal": "MNRAS",
+    "kind": "article",
+    "topics": [
+      "dynamics"
+    ],
+    "doi": "10.1093/mnrasl/slz060",
+    "arxiv": "1902.03980",
+    "adsurl": "https://scixplorer.org/abs/2019MNRAS.486L..69Z",
+    "raw": "@ARTICLE{Zuluaga2019,\n       author = {{Zuluaga}, Jorge I. and {Cuartas-Restrepo}, Pablo A. and {Ospina}, Jonathan and {Sucerquia}, Mario},\n        title = \"{Can we predict the impact conditions of metre-sized meteoroids?}\",\n      journal = {\\mnras},\n     keywords = {methods: numerical, meteorites, meteors, meteoroids, Astrophysics - Earth and Planetary Astrophysics},\n         year = 2019,\n        month = jun,\n       volume = {486},\n       number = {1},\n        pages = {L69-L73},\n          doi = {10.1093/mnrasl/slz060},\narchivePrefix = {arXiv},\n       eprint = {1902.03980},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2019MNRAS.486L..69Z},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Sucerquia2019a",
+    "title": "Ploonets: formation, evolution, and detectability of tidally detached exomoons",
+    "year": 2019,
+    "authors": [
+      "Sucerquia, Mario",
+      "Alvarado-Montes, Jaime A.",
+      "Zuluaga, Jorge I.",
+      "Cuello, Nicolás",
+      "Giuppone, Cristian"
+    ],
+    "journal": "MNRAS",
+    "kind": "article",
+    "topics": [
+      "moons"
+    ],
+    "doi": "10.1093/mnras/stz2110",
+    "arxiv": "1906.11400",
+    "adsurl": "https://scixplorer.org/abs/2019MNRAS.489.2313S",
+    "raw": "@ARTICLE{Sucerquia2019a,\n       author = {{Sucerquia}, Mario and {Alvarado-Montes}, Jaime A. and {Zuluaga}, Jorge I. and {Cuello}, Nicol{\\'a}s and {Giuppone}, Cristian},\n        title = \"{Ploonets: formation, evolution, and detectability of tidally detached exomoons}\",\n      journal = {\\mnras},\n     keywords = {Techniques: photometric, Planets and satellites: atmospheres, Planets and satellites: dynamical evolution and stability, Astrophysics - Earth and Planetary Astrophysics},\n         year = 2019,\n        month = oct,\n       volume = {489},\n       number = {2},\n        pages = {2313-2322},\n          doi = {10.1093/mnras/stz2110},\narchivePrefix = {arXiv},\n       eprint = {1906.11400},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2019MNRAS.489.2313S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Sucerquia2019b",
+    "title": "Adventures in Pandora's land. Evolution, behavior and detection of moons and rings around close-in exoplanets",
+    "year": 2019,
+    "authors": [
+      "Sucerquia, Mario Alexander"
+    ],
+    "journal": "",
+    "kind": "thesis",
+    "topics": [
+      "moons",
+      "rings"
+    ],
+    "doi": "",
+    "arxiv": "",
+    "adsurl": "https://scixplorer.org/abs/2019PhDT.......184S",
+    "raw": "@PHDTHESIS{Sucerquia2019b,\n       author = {{Sucerquia}, Mario Alexander},\n        title = \"{Adventures in Pandora's land. Evolution, behavior and detection of moons and rings around close-in exoplanets}\",\n       school = {University of Antioquia, Colombia},\n         year = 2019,\n        month = jan,\n       adsurl = {https://scixplorer.org/abs/2019PhDT.......184S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Zuluaga2018a",
+    "title": "A General Method for Assessing the Origin of Interstellar Small Bodies: The Case of 1I/2017 U1 (‘Oumuamua)",
+    "year": 2018,
+    "authors": [
+      "Zuluaga, Jorge I.",
+      "Sánchez-Hernández, Oscar",
+      "Sucerquia, Mario",
+      "Ferrín, Ignacio"
+    ],
+    "journal": "The Astronomical Journal",
+    "kind": "article",
+    "topics": [
+      "dynamics"
+    ],
+    "doi": "10.3847/1538-3881/aabd7c",
+    "arxiv": "1711.09397",
+    "adsurl": "https://scixplorer.org/abs/2018AJ....155..236Z",
+    "raw": "@ARTICLE{Zuluaga2018a,\n       author = {{Zuluaga}, Jorge I. and {S{\\'a}nchez-Hern{\\'a}ndez}, Oscar and {Sucerquia}, Mario and {Ferr{\\'\\i}n}, Ignacio},\n        title = \"{A General Method for Assessing the Origin of Interstellar Small Bodies: The Case of 1I/2017 U1 ({\\textquoteleft}Oumuamua)}\",\n      journal = {\\aj},\n     keywords = {local interstellar matter, methods: numerical, minor planets, asteroids: individual: 1I\\&2017 U1, Astrophysics - Earth and Planetary Astrophysics},\n         year = 2018,\n        month = jun,\n       volume = {155},\n       number = {6},\n          eid = {236},\n        pages = {236},\n          doi = {10.3847/1538-3881/aabd7c},\narchivePrefix = {arXiv},\n       eprint = {1711.09397},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2018AJ....155..236Z},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Zuluaga2018b",
+    "title": "Towards a theoretical determination of the geographical probability distribution of meteoroid impacts on Earth",
+    "year": 2018,
+    "authors": [
+      "Zuluaga, Jorge I.",
+      "Sucerquia, Mario"
+    ],
+    "journal": "MNRAS",
+    "kind": "article",
+    "topics": [
+      "dynamics"
+    ],
+    "doi": "10.1093/mnras/sty702",
+    "arxiv": "1801.05720",
+    "adsurl": "https://scixplorer.org/abs/2018MNRAS.477.1970Z",
+    "raw": "@ARTICLE{Zuluaga2018b,\n       author = {{Zuluaga}, Jorge I. and {Sucerquia}, Mario},\n        title = \"{Towards a theoretical determination of the geographical probability distribution of meteoroid impacts on Earth}\",\n      journal = {\\mnras},\n     keywords = {methods: numerical, meteorites, meteors, meteoroids, Astrophysics - Earth and Planetary Astrophysics},\n         year = 2018,\n        month = jun,\n       volume = {477},\n       number = {2},\n        pages = {1970-1983},\n          doi = {10.1093/mnras/sty702},\narchivePrefix = {arXiv},\n       eprint = {1801.05720},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2018MNRAS.477.1970Z},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Ramirez2018",
+    "title": "Constraints for Exomoon Detectability via Tidal Migration",
+    "year": 2018,
+    "authors": [
+      "Ramírez, Vanesa",
+      "Sucerquia, Alvarado, J., Zuluaga, J., M."
+    ],
+    "journal": "Diversis Mundi: The Solar System in an Exoplanetary Context",
+    "kind": "conference",
+    "topics": [
+      "moons"
+    ],
+    "doi": "10.5281/zenodo.1317515",
+    "arxiv": "",
+    "adsurl": "https://scixplorer.org/abs/2018dmss.confE..26R",
+    "raw": "@INPROCEEDINGS{Ramirez2018,\n       author = {{Ram{\\'\\i}rez}, Vanesa and {Sucerquia}, Alvarado, J., Zuluaga, J., M.},\n        title = \"{Constraints for Exomoon Detectability via Tidal Migration}\",\n     keywords = {Zenodo community diversismundi2018},\n    booktitle = {Diversis Mundi: The Solar System in an Exoplanetary Context},\n         year = 2018,\n        month = jul,\n          eid = {26},\n        pages = {26},\n          doi = {10.5281/zenodo.1317515},\n       adsurl = {https://scixplorer.org/abs/2018dmss.confE..26R},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Sucerquia2018",
+    "title": "Ploonets: Shadows of a Co-Orbital Transiting Companion",
+    "year": 2018,
+    "authors": [
+      "Sucerquia, Mario",
+      "Alvarado, J.",
+      "Cuello, N.",
+      "Zuluaga, J."
+    ],
+    "journal": "Diversis Mundi: The Solar System in an Exoplanetary Context",
+    "kind": "conference",
+    "topics": [
+      "moons"
+    ],
+    "doi": "10.5281/zenodo.1317519",
+    "arxiv": "",
+    "adsurl": "https://scixplorer.org/abs/2018dmss.confE..28S",
+    "raw": "@INPROCEEDINGS{Sucerquia2018,\n       author = {{Sucerquia}, Mario and {Alvarado}, J. and {Cuello}, N. and {Zuluaga}, J.},\n        title = \"{Ploonets: Shadows of a Co-Orbital Transiting Companion}\",\n     keywords = {Zenodo community diversismundi2018},\n    booktitle = {Diversis Mundi: The Solar System in an Exoplanetary Context},\n         year = 2018,\n        month = jul,\n          eid = {28},\n        pages = {28},\n          doi = {10.5281/zenodo.1317519},\n       adsurl = {https://scixplorer.org/abs/2018dmss.confE..28S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Zuluaga2018c",
+    "title": "iWander: Dynamics of interstellar wanderers",
+    "year": 2018,
+    "authors": [
+      "Zuluaga, Jorge I.",
+      "Sanchez-Hernandez, Oscar",
+      "Sucerquia, Mario",
+      "Ferrin, Ignacio"
+    ],
+    "journal": "",
+    "kind": "software",
+    "topics": [
+      "dynamics"
+    ],
+    "doi": "",
+    "arxiv": "",
+    "adsurl": "https://scixplorer.org/abs/2018ascl.soft01002Z",
+    "raw": "@software{Zuluaga2018c,\n       author = {{Zuluaga}, Jorge I. and {Sanchez-Hernandez}, Oscar and {Sucerquia}, Mario and {Ferrin}, Ignacio},\n        title = \"{iWander: Dynamics of interstellar wanderers}\",\n howpublished = {Astrophysics Source Code Library, record ascl:1801.002},\n         year = 2018,\n        month = jan,\n          eid = {ascl:1801.002},\narchivePrefix = {ascl},\n       eprint = {1801.002},\n       adsurl = {https://scixplorer.org/abs/2018ascl.soft01002Z},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Sucerquia2017a",
+    "title": "Anomalous light curves of young tilted exorings",
+    "year": 2017,
+    "authors": [
+      "Sucerquia, Mario",
+      "Alvarado-Montes, J. A.",
+      "Ramírez, Vanesa",
+      "Zuluaga, Jorge I."
+    ],
+    "journal": "MNRAS",
+    "kind": "article",
+    "topics": [
+      "rings"
+    ],
+    "doi": "10.1093/mnrasl/slx151",
+    "arxiv": "1708.04600",
+    "adsurl": "https://scixplorer.org/abs/2017MNRAS.472L.120S",
+    "raw": "@ARTICLE{Sucerquia2017a,\n       author = {{Sucerquia}, Mario and {Alvarado-Montes}, J.~A. and {Ram{\\'\\i}rez}, Vanesa and {Zuluaga}, Jorge I.},\n        title = \"{Anomalous light curves of young tilted exorings}\",\n      journal = {\\mnras},\n     keywords = {techniques: photometric, planets and satellites: dynamical evolution and stability, planets and satellites: rings, stars: individual: KIC-8462852, stars: individual: J1407, stars: individual: PDS-110, Astrophysics - Earth and Planetary Astrophysics},\n         year = 2017,\n        month = nov,\n       volume = {472},\n       number = {1},\n        pages = {L120-L124},\n          doi = {10.1093/mnrasl/slx151},\narchivePrefix = {arXiv},\n       eprint = {1708.04600},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2017MNRAS.472L.120S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Alvarado-Montes2017",
+    "title": "The effect of close-in giant planets' evolution on tidal-induced migration of exomoons",
+    "year": 2017,
+    "authors": [
+      "Alvarado-Montes, J. A.",
+      "Zuluaga, Jorge I.",
+      "Sucerquia, Mario"
+    ],
+    "journal": "MNRAS",
+    "kind": "article",
+    "topics": [
+      "moons"
+    ],
+    "doi": "10.1093/mnras/stx1745",
+    "arxiv": "1707.02906",
+    "adsurl": "https://scixplorer.org/abs/2017MNRAS.471.3019A",
+    "raw": "@ARTICLE{Alvarado-Montes2017,\n       author = {{Alvarado-Montes}, J.~A. and {Zuluaga}, Jorge I. and {Sucerquia}, Mario},\n        title = \"{The effect of close-in giant planets' evolution on tidal-induced migration of exomoons}\",\n      journal = {\\mnras},\n     keywords = {planets and satellites: dynamical evolution and stability, planets and satellites: physical evolution, Astrophysics - Earth and Planetary Astrophysics},\n         year = 2017,\n        month = nov,\n       volume = {471},\n       number = {3},\n        pages = {3019-3027},\n          doi = {10.1093/mnras/stx1745},\narchivePrefix = {arXiv},\n       eprint = {1707.02906},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2017MNRAS.471.3019A},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Zuluaga2017b",
+    "title": "An Approximation to a Geographical and Temporal Distribution of Meteoroid Impacts on Earth",
+    "year": 2017,
+    "authors": [
+      "Zuluaga, J. I.",
+      "Sucerquia, M."
+    ],
+    "journal": "Revista Mexicana de Astronomia y Astrofisica Conference Series",
+    "kind": "conference",
+    "topics": [
+      "dynamics"
+    ],
+    "doi": "",
+    "arxiv": "",
+    "adsurl": "https://scixplorer.org/abs/2017RMxAC..49...79Z",
+    "raw": "@INPROCEEDINGS{Zuluaga2017b,\n       author = {{Zuluaga}, J.~I. and {Sucerquia}, M.},\n        title = \"{An Approximation to a Geographical and Temporal Distribution of Meteoroid Impacts on Earth}\",\n     keywords = {celestial mechanics, meteoroids, methods: numerical},\n    booktitle = {Revista Mexicana de Astronomia y Astrofisica Conference Series},\n         year = 2017,\n       series = {Revista Mexicana de Astronomia y Astrofisica Conference Series},\n       volume = {49},\n        month = jul,\n        pages = {79-79},\n       adsurl = {https://scixplorer.org/abs/2017RMxAC..49...79Z},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Cuartas-Restrepo2017",
+    "title": "Spin-Orbit Evolution of GJ 667C system: Effects of composition and perturbations",
+    "year": 2017,
+    "authors": [
+      "Cuartas-Restrepo, P. A.",
+      "Melita, M. D.",
+      "Zuluaga, J. I.",
+      "Portilla, B. A.",
+      "Sucerquia, M.",
+      "Miloni, O."
+    ],
+    "journal": "Revista Mexicana de Astronomia y Astrofisica Conference Series",
+    "kind": "conference",
+    "topics": [
+      "dynamics"
+    ],
+    "doi": "",
+    "arxiv": "",
+    "adsurl": "https://scixplorer.org/abs/2017RMxAC..49...70C",
+    "raw": "@INPROCEEDINGS{Cuartas-Restrepo2017,\n       author = {{Cuartas-Restrepo}, P.~A. and {Melita}, M.~D. and {Zuluaga}, J.~I. and {Portilla}, B.~A. and {Sucerquia}, M. and {Miloni}, O.},\n        title = \"{Spin-Orbit Evolution of GJ 667C system: Effects of composition and perturbations}\",\n     keywords = {planets and satellites: dynamical evolution and stability, individual (GJ 667C), planet-star interactions},\n    booktitle = {Revista Mexicana de Astronomia y Astrofisica Conference Series},\n         year = 2017,\n       series = {Revista Mexicana de Astronomia y Astrofisica Conference Series},\n       volume = {49},\n        month = jul,\n        pages = {70-70},\n       adsurl = {https://scixplorer.org/abs/2017RMxAC..49...70C},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Sucerquia2017b",
+    "title": "The behavior of the planetary rings under the Kozai Mechanism",
+    "year": 2017,
+    "authors": [
+      "Sucerquia, M. A.",
+      "Ramírez, C. V.",
+      "Zuluaga, J. I."
+    ],
+    "journal": "Revista Mexicana de Astronomia y Astrofisica Conference Series",
+    "kind": "conference",
+    "topics": [
+      "rings"
+    ],
+    "doi": "",
+    "arxiv": "",
+    "adsurl": "https://scixplorer.org/abs/2017RMxAC..49Q.157S",
+    "raw": "@INPROCEEDINGS{Sucerquia2017b,\n       author = {{Sucerquia}, M.~A. and {Ram{\\'\\i}rez}, C.~V. and {Zuluaga}, J.~I.},\n        title = \"{The behavior of the planetary rings under the Kozai Mechanism}\",\n    booktitle = {Revista Mexicana de Astronomia y Astrofisica Conference Series},\n         year = 2017,\n       series = {Revista Mexicana de Astronomia y Astrofisica Conference Series},\n       volume = {49},\n        month = jul,\n        pages = {157-157},\n       adsurl = {https://scixplorer.org/abs/2017RMxAC..49Q.157S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Zuluaga2017a",
+    "title": "exorings: Exoring Transit Properties",
+    "year": 2017,
+    "authors": [
+      "Zuluaga, Jorge I.",
+      "Kipping, David M.",
+      "Sucerquia, Mario",
+      "Alvarado, Jaime A."
+    ],
+    "journal": "",
+    "kind": "software",
+    "topics": [
+      "rings"
+    ],
+    "doi": "",
+    "arxiv": "",
+    "adsurl": "https://scixplorer.org/abs/2017ascl.soft03008Z",
+    "raw": "@software{Zuluaga2017a,\n       author = {{Zuluaga}, Jorge I. and {Kipping}, David M. and {Sucerquia}, Mario and {Alvarado}, Jaime A.},\n        title = \"{exorings: Exoring Transit Properties}\",\n howpublished = {Astrophysics Source Code Library, record ascl:1703.008},\n         year = 2017,\n        month = mar,\n          eid = {ascl:1703.008},\narchivePrefix = {ascl},\n       eprint = {1703.008},\n       adsurl = {https://scixplorer.org/abs/2017ascl.soft03008Z},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Cuartas-Restrepo2016a",
+    "title": "Spin-orbit evolution of the GJ 667C system: the effect of composition and other planets' perturbations",
+    "year": 2016,
+    "authors": [
+      "Cuartas-Restrepo, P. A.",
+      "Melita, M.",
+      "Zuluaga, J. I.",
+      "Portilla-Revelo, B.",
+      "Sucerquia, M.",
+      "Miloni, O."
+    ],
+    "journal": "MNRAS",
+    "kind": "article",
+    "topics": [
+      "dynamics"
+    ],
+    "doi": "10.1093/mnras/stw1961",
+    "arxiv": "1606.07546",
+    "adsurl": "https://scixplorer.org/abs/2016MNRAS.463.1592C",
+    "raw": "@ARTICLE{Cuartas-Restrepo2016a,\n       author = {{Cuartas-Restrepo}, P.~A. and {Melita}, M. and {Zuluaga}, J.~I. and {Portilla-Revelo}, B. and {Sucerquia}, M. and {Miloni}, O.},\n        title = \"{Spin-orbit evolution of the GJ 667C system: the effect of composition and other planets' perturbations}\",\n      journal = {\\mnras},\n     keywords = {planets and satellites: dynamical evolution and stability, planets and satellites: individual: GJ 667C, planet-star interactions, Astrophysics - Earth and Planetary Astrophysics},\n         year = 2016,\n        month = dec,\n       volume = {463},\n       number = {2},\n        pages = {1592-1604},\n          doi = {10.1093/mnras/stw1961},\narchivePrefix = {arXiv},\n       eprint = {1606.07546},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2016MNRAS.463.1592C},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Cuartas-Restrepo2016b",
+    "title": "TIDEV: Tidal Evolution package",
+    "year": 2016,
+    "authors": [
+      "Cuartas-Restrepo, P.",
+      "Melita, M.",
+      "Zuluaga, J.",
+      "Portilla, B.",
+      "Sucerquia, M.",
+      "Miloni, O."
+    ],
+    "journal": "",
+    "kind": "software",
+    "topics": [
+      "dynamics"
+    ],
+    "doi": "",
+    "arxiv": "",
+    "adsurl": "https://scixplorer.org/abs/2016ascl.soft09021C",
+    "raw": "@software{Cuartas-Restrepo2016b,\n       author = {{Cuartas-Restrepo}, P. and {Melita}, M. and {Zuluaga}, J. and {Portilla}, B. and {Sucerquia}, M. and {Miloni}, O.},\n        title = \"{TIDEV: Tidal Evolution package}\",\n howpublished = {Astrophysics Source Code Library, record ascl:1609.021},\n         year = 2016,\n        month = sep,\n          eid = {ascl:1609.021},\narchivePrefix = {ascl},\n       eprint = {1609.021},\n       adsurl = {https://scixplorer.org/abs/2016ascl.soft09021C},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Zuluaga2015",
+    "title": "A Novel Method for Identifying Exoplanetary Rings",
+    "year": 2015,
+    "authors": [
+      "Zuluaga, Jorge I.",
+      "Kipping, David M.",
+      "Sucerquia, Mario",
+      "Alvarado, Jaime A."
+    ],
+    "journal": "The Astrophysical Journal Letters",
+    "kind": "article",
+    "topics": [
+      "rings"
+    ],
+    "doi": "10.1088/2041-8205/803/1/L14",
+    "arxiv": "1502.07818",
+    "adsurl": "https://scixplorer.org/abs/2015ApJ...803L..14Z",
+    "raw": "@ARTICLE{Zuluaga2015,\n       author = {{Zuluaga}, Jorge I. and {Kipping}, David M. and {Sucerquia}, Mario and {Alvarado}, Jaime A.},\n        title = \"{A Novel Method for Identifying Exoplanetary Rings}\",\n      journal = {\\apjl},\n     keywords = {methods: analytical, occultations, planets and satellites: rings, techniques: photometric, Astrophysics - Earth and Planetary Astrophysics},\n         year = 2015,\n        month = apr,\n       volume = {803},\n       number = {1},\n          eid = {L14},\n        pages = {L14},\n          doi = {10.1088/2041-8205/803/1/L14},\narchivePrefix = {arXiv},\n       eprint = {1502.07818},\n primaryClass = {astro-ph.EP},\n       adsurl = {https://scixplorer.org/abs/2015ApJ...803L..14Z},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Cuartas-Restrepo2014b",
+    "title": "The Spin-Orbit Evolution of the GJ 667C System",
+    "year": 2014,
+    "authors": [
+      "Cuartas-Restrepo, P.",
+      "Melita, M.",
+      "Zuluaga, J. I.",
+      "Hoyos, J.",
+      "Sucerquia, M.",
+      "Portilla, B."
+    ],
+    "journal": "Search for Life Beyond the Solar System. Exoplanets, Biosignatures & Instruments",
+    "kind": "conference",
+    "topics": [
+      "dynamics"
+    ],
+    "doi": "",
+    "arxiv": "",
+    "adsurl": "https://scixplorer.org/abs/2014ebi..confP2.15C",
+    "raw": "@INPROCEEDINGS{Cuartas-Restrepo2014b,\n       author = {{Cuartas-Restrepo}, P. and {Melita}, M. and {Zuluaga}, J.~I. and {Hoyos}, J. and {Sucerquia}, M. and {Portilla}, B.},\n        title = \"{The Spin-Orbit Evolution of the GJ 667C System}\",\n    booktitle = {Search for Life Beyond the Solar System. Exoplanets, Biosignatures \\& Instruments},\n         year = 2014,\n       editor = {{Apai}, Daniel and {Gabor}, Pavel},\n        month = mar,\n          eid = {P2.15},\n        pages = {P2.15},\n       adsurl = {https://scixplorer.org/abs/2014ebi..confP2.15C},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  },
+  {
+    "id": "Cuartas-Restrepo2014a",
+    "title": "Tidal, thermal and magnetic evolution of terrestrial exoplanets in the habitable zone of dwarf stars",
+    "year": 2014,
+    "authors": [
+      "Cuartas-Restrepo, P.",
+      "Melita, M.",
+      "Zuluaga, J.",
+      "Hoyos, J.",
+      "Sucerquia, M."
+    ],
+    "journal": "Revista Mexicana de Astronomia y Astrofisica Conference Series",
+    "kind": "conference",
+    "topics": [
+      "dynamics"
+    ],
+    "doi": "",
+    "arxiv": "",
+    "adsurl": "https://scixplorer.org/abs/2014RMxAC..44R.130C",
+    "raw": "@INPROCEEDINGS{Cuartas-Restrepo2014a,\n       author = {{Cuartas-Restrepo}, P. and {Melita}, M. and {Zuluaga}, J. and {Hoyos}, J. and {Sucerquia}, M.},\n        title = \"{Tidal, thermal and magnetic evolution of terrestrial exoplanets in the habitable zone of dwarf stars}\",\n    booktitle = {Revista Mexicana de Astronomia y Astrofisica Conference Series},\n         year = 2014,\n       series = {Revista Mexicana de Astronomia y Astrofisica Conference Series},\n       volume = {44},\n        month = oct,\n        pages = {130-130},\n       adsurl = {https://scixplorer.org/abs/2014RMxAC..44R.130C},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+  }
+]

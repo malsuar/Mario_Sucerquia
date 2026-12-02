@@ -1,0 +1,30 @@
+{
+  "source": "NASA ADS / SciXplorer",
+  "accessed": "2026-12-02",
+  "query": "author:\"M. Sucerquia\"",
+  "url": "https://scixplorer.org/search/metrics?q=author%3A%22M.%20Sucerquia%22&d=astrophysics",
+  "scope": "All 42 records returned by the supplied author-name search; not an ORCID-validated author bibliography. Refereed status is SciX classification and includes corrections.",
+  "records": 42,
+  "refereed": 28,
+  "citations": 355,
+  "citations_to_refereed_records": 351,
+  "self_citations": 56,
+  "h_index": 11,
+  "g_index": 18,
+  "i10_index": 16,
+  "annual": [
+    {"year":2014,"refereed":0,"other":2},
+    {"year":2015,"refereed":1,"other":0},
+    {"year":2016,"refereed":1,"other":1},
+    {"year":2017,"refereed":2,"other":4},
+    {"year":2018,"refereed":2,"other":3},
+    {"year":2019,"refereed":3,"other":0},
+    {"year":2020,"refereed":3,"other":0},
+    {"year":2021,"refereed":1,"other":0},
+    {"year":2022,"refereed":2,"other":1},
+    {"year":2023,"refereed":0,"other":0},
+    {"year":2024,"refereed":3,"other":0},
+    {"year":2025,"refereed":6,"other":1},
+    {"year":2026,"refereed":4,"other":2}
+  ]
+}

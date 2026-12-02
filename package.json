@@ -1,0 +1,17 @@
+{
+  "name": "mario-sucerquia-website",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "content": "python3 scripts/build_content.py",
+    "dev": "npm run content && astro dev --host 127.0.0.1",
+    "build": "npm run content && astro build",
+    "build:static": "python3 scripts/build_content.py --static",
+    "preview": "astro preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "astro": "7.3.2"
+  },
+  "engines": { "node": ">=24" }
+}
