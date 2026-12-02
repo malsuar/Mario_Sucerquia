@@ -17,7 +17,7 @@
 - Confirmed the live English and Spanish pages in the browser.
 - Visually reviewed the desktop homepage; tested system switching, publication search and the refereed-series chart control.
 - Replaced the obsolete Jekyll Docker check with a reproducible static-site validation workflow.
-- The public site links to ORCID; the source PDF CV is not published.
+- The public CV PDF was explicitly approved for publication on 2026-12-02 and is linked from both language editions. The original local source filename remains ignored by Git.
 
 ## Optional or unverified
 

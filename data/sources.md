@@ -17,3 +17,9 @@ No per-paper citation values or citation history were retrieved. Do not fabricat
 Custom academic adaptation of Astro Cactus, downloaded from https://github.com/chrismwilliams/astro-theme-cactus on 2026-12-02 (version 8.3.0). Retains its Astro foundation and theme initialisation component; the presentation, research explorer, bibliography and metrics components are custom. Upstream MIT notice is preserved in `LICENSE-Cactus`.
 
 Research diagrams are schematic, not integrations or measured systems. No pictures of third parties are reused. Publication topic assignments are editorial categories, not SciX network clusters.
+
+## Tides and planetary disruption · 2026-12-02
+
+The fourth atlas category and its three related papers were requested by Mario. The repeated observational-signatures link is included only once. Descriptions were checked against the primary abstracts at https://arxiv.org/abs/2505.18941, https://arxiv.org/abs/2601.12501 and https://arxiv.org/abs/2507.11693. TOI-2109b is described as constraining tidal dissipation and possible orbital decay; it is not presented as a confirmed planetary disruption. The other papers model disruption observables and volatile transfer, respectively.
+
+Mario explicitly requested publication of his CV PDF on 2026-12-02. The exact provided PDF is served as `assets/Mario-Sucerquia-CV.pdf`, with the authoritative public copy in `public/assets/`. The original local source is not committed separately.

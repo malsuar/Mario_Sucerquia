@@ -2,7 +2,7 @@
 
 Live target: **https://malsuar.github.io/Mario_Sucerquia/**
 
-English and Spanish academic portfolio with a research-system explorer, searchable bibliography, an ORCID academic-profile link and dated SciXplorer metrics. Custom academic adaptation of Astro Cactus; the upstream MIT notice is retained in `LICENSE-Cactus`.
+English and Spanish academic portfolio with a research-system explorer, searchable bibliography, a downloadable CV and dated SciXplorer metrics. Custom academic adaptation of Astro Cactus; the upstream MIT notice is retained in `LICENSE-Cactus`.
 
 ## Current publishing setup
 
@@ -31,7 +31,7 @@ Astro compilation is a separate optional build path; the current static deployme
 ## Update content
 
 - Replace `export-bibtex.bib` with a fresh export. Exact original citations are retained.
-- The PDF CV is not published. The website links to the existing public ORCID profile; publishing a PDF copy requires separate approval for that exact file and destination.
+- The approved public CV is `public/assets/Mario-Sucerquia-CV.pdf`. Replace that file, then regenerate the static pages. The original local source PDF is ignored by Git.
 - Update the bilingual biography, teaching and research text in `scripts/build_content.py`.
 - Metrics are a dated snapshot in `data/metrics.json`. Preserve the source query, date and scope. Update the original annual CSV and JSON together; do not infer citation history or mix query scopes. Headline figures are read from JSON; the explanatory prose also needs updating for a new snapshot.
 - Source provenance and limitations are documented in `data/sources.md`.
