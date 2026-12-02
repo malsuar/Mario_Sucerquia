@@ -1,0 +1,1415 @@
+{
+  "date": "2026-12-02",
+  "query": "author:\"M. Sucerquia\"",
+  "concepts": [
+    {
+      "term": "planet",
+      "frequency": 36,
+      "specificity": 0.09538349304658383,
+      "record_count": 170
+    },
+    {
+      "term": "system",
+      "frequency": 30,
+      "specificity": 0.19522626949594227,
+      "record_count": 73
+    },
+    {
+      "term": "ring",
+      "frequency": 11,
+      "specificity": 0.21647042104235406,
+      "record_count": 64
+    },
+    {
+      "term": "evolution",
+      "frequency": 24,
+      "specificity": 0.23346936214049838,
+      "record_count": 58
+    },
+    {
+      "term": "star",
+      "frequency": 22,
+      "specificity": 0.26481782300953643,
+      "record_count": 49
+    },
+    {
+      "term": "planetary",
+      "frequency": 22,
+      "specificity": 0.26481782300953643,
+      "record_count": 49
+    },
+    {
+      "term": "tidal",
+      "frequency": 14,
+      "specificity": 0.3010299956639812,
+      "record_count": 41
+    },
+    {
+      "term": "orbit",
+      "frequency": 22,
+      "specificity": 0.31175386105575426,
+      "record_count": 39
+    },
+    {
+      "term": "time",
+      "frequency": 18,
+      "specificity": 0.3174204118521505,
+      "record_count": 38
+    },
+    {
+      "term": "orbital",
+      "frequency": 19,
+      "specificity": 0.3294253672234464,
+      "record_count": 36
+    },
+    {
+      "term": "light",
+      "frequency": 15,
+      "specificity": 0.3294253672234464,
+      "record_count": 36
+    },
+    {
+      "term": "binary",
+      "frequency": 8,
+      "specificity": 0.3357921019231932,
+      "record_count": 35
+    },
+    {
+      "term": "transit",
+      "frequency": 18,
+      "specificity": 0.3357921019231932,
+      "record_count": 35
+    },
+    {
+      "term": "mass",
+      "frequency": 16,
+      "specificity": 0.3424226808222063,
+      "record_count": 34
+    },
+    {
+      "term": "exoplanet",
+      "frequency": 16,
+      "specificity": 0.34933467523853623,
+      "record_count": 33
+    },
+    {
+      "term": "model",
+      "frequency": 14,
+      "specificity": 0.34933467523853623,
+      "record_count": 33
+    },
+    {
+      "term": "effect",
+      "frequency": 18,
+      "specificity": 0.3565473235138125,
+      "record_count": 32
+    },
+    {
+      "term": "method",
+      "frequency": 17,
+      "specificity": 0.37196116628618314,
+      "record_count": 30
+    },
+    {
+      "term": "result",
+      "frequency": 17,
+      "specificity": 0.38021124171160603,
+      "record_count": 29
+    },
+    {
+      "term": "moon",
+      "frequency": 10,
+      "specificity": 0.38886035082011916,
+      "record_count": 28
+    },
+    {
+      "term": "host",
+      "frequency": 17,
+      "specificity": 0.3979400086720376,
+      "record_count": 27
+    },
+    {
+      "term": "curve",
+      "frequency": 14,
+      "specificity": 0.3979400086720376,
+      "record_count": 27
+    },
+    {
+      "term": "stability",
+      "frequency": 8,
+      "specificity": 0.40748532657826797,
+      "record_count": 26
+    },
+    {
+      "term": "exomoon",
+      "frequency": 6,
+      "specificity": 0.41753556473541836,
+      "record_count": 25
+    },
+    {
+      "term": "impact",
+      "frequency": 8,
+      "specificity": 0.41753556473541836,
+      "record_count": 25
+    },
+    {
+      "term": "find",
+      "frequency": 19,
+      "specificity": 0.42813479402878873,
+      "record_count": 24
+    },
+    {
+      "term": "close",
+      "frequency": 13,
+      "specificity": 0.43933269383026263,
+      "record_count": 23
+    },
+    {
+      "term": "eccentricity",
+      "frequency": 11,
+      "specificity": 0.43933269383026263,
+      "record_count": 23
+    },
+    {
+      "term": "SUB",
+      "frequency": 7,
+      "specificity": 0.43933269383026263,
+      "record_count": 23
+    },
+    {
+      "term": "circumbinary",
+      "frequency": 4,
+      "specificity": 0.43933269383026263,
+      "record_count": 23
+    },
+    {
+      "term": "stellar",
+      "frequency": 14,
+      "specificity": 0.45118552062526274,
+      "record_count": 22
+    },
+    {
+      "term": "simulation",
+      "frequency": 16,
+      "specificity": 0.45118552062526274,
+      "record_count": 22
+    },
+    {
+      "term": "exoring",
+      "frequency": 8,
+      "specificity": 0.45118552062526274,
+      "record_count": 22
+    },
+    {
+      "term": "dynamical",
+      "frequency": 13,
+      "specificity": 0.4637572931616809,
+      "record_count": 21
+    },
+    {
+      "term": "study",
+      "frequency": 15,
+      "specificity": 0.47712125471966244,
+      "record_count": 20
+    },
+    {
+      "term": "period",
+      "frequency": 9,
+      "specificity": 0.4913616938342727,
+      "record_count": 19
+    },
+    {
+      "term": "giant",
+      "frequency": 12,
+      "specificity": 0.4913616938342727,
+      "record_count": 19
+    },
+    {
+      "term": "parameter",
+      "frequency": 11,
+      "specificity": 0.5065762340579381,
+      "record_count": 18
+    },
+    {
+      "term": "migration",
+      "frequency": 8,
+      "specificity": 0.5065762340579381,
+      "record_count": 18
+    },
+    {
+      "term": "formation",
+      "frequency": 13,
+      "specificity": 0.5228787452803376,
+      "record_count": 17
+    },
+    {
+      "term": "body",
+      "frequency": 12,
+      "specificity": 0.5228787452803376,
+      "record_count": 17
+    },
+    {
+      "term": "object",
+      "frequency": 11,
+      "specificity": 0.5404030902638703,
+      "record_count": 16
+    },
+    {
+      "term": "radius",
+      "frequency": 9,
+      "specificity": 0.5404030902638703,
+      "record_count": 16
+    },
+    {
+      "term": "produce",
+      "frequency": 11,
+      "specificity": 0.5404030902638703,
+      "record_count": 16
+    },
+    {
+      "term": "change",
+      "frequency": 10,
+      "specificity": 0.5404030902638703,
+      "record_count": 16
+    },
+    {
+      "term": "Earth",
+      "frequency": 9,
+      "specificity": 0.5593080109070125,
+      "record_count": 15
+    },
+    {
+      "term": "configuration",
+      "frequency": 10,
+      "specificity": 0.5593080109070125,
+      "record_count": 15
+    },
+    {
+      "term": "variation",
+      "frequency": 10,
+      "specificity": 0.5593080109070125,
+      "record_count": 15
+    },
+    {
+      "term": "future",
+      "frequency": 15,
+      "specificity": 0.5593080109070125,
+      "record_count": 15
+    },
+    {
+      "term": "aim",
+      "frequency": 12,
+      "specificity": 0.5593080109070125,
+      "record_count": 15
+    },
+    {
+      "term": "stable",
+      "frequency": 10,
+      "specificity": 0.5593080109070125,
+      "record_count": 15
+    },
+    {
+      "term": "predict",
+      "frequency": 8,
+      "specificity": 0.5593080109070125,
+      "record_count": 15
+    },
+    {
+      "term": "resonance",
+      "frequency": 9,
+      "specificity": 0.5797835966168101,
+      "record_count": 14
+    },
+    {
+      "term": "low",
+      "frequency": 6,
+      "specificity": 0.5797835966168101,
+      "record_count": 14
+    },
+    {
+      "term": "gas",
+      "frequency": 6,
+      "specificity": 0.5797835966168101,
+      "record_count": 14
+    },
+    {
+      "term": "property",
+      "frequency": 10,
+      "specificity": 0.5797835966168101,
+      "record_count": 14
+    },
+    {
+      "term": "detect",
+      "frequency": 11,
+      "specificity": 0.6020599913279624,
+      "record_count": 13
+    },
+    {
+      "term": "event",
+      "frequency": 4,
+      "specificity": 0.6020599913279624,
+      "record_count": 13
+    },
+    {
+      "term": "dynamic",
+      "frequency": 10,
+      "specificity": 0.6020599913279624,
+      "record_count": 13
+    },
+    {
+      "term": "observational",
+      "frequency": 8,
+      "specificity": 0.6020599913279624,
+      "record_count": 13
+    },
+    {
+      "term": "disk",
+      "frequency": 5,
+      "specificity": 0.6020599913279624,
+      "record_count": 13
+    },
+    {
+      "term": "probability",
+      "frequency": 5,
+      "specificity": 0.6020599913279624,
+      "record_count": 13
+    },
+    {
+      "term": "region",
+      "frequency": 5,
+      "specificity": 0.626419337187407,
+      "record_count": 12
+    },
+    {
+      "term": "present",
+      "frequency": 11,
+      "specificity": 0.626419337187407,
+      "record_count": 12
+    },
+    {
+      "term": "long",
+      "frequency": 8,
+      "specificity": 0.626419337187407,
+      "record_count": 12
+    },
+    {
+      "term": "signature",
+      "frequency": 6,
+      "specificity": 0.626419337187407,
+      "record_count": 12
+    },
+    {
+      "term": "form",
+      "frequency": 10,
+      "specificity": 0.626419337187407,
+      "record_count": 12
+    },
+    {
+      "term": "estimate",
+      "frequency": 11,
+      "specificity": 0.626419337187407,
+      "record_count": 12
+    },
+    {
+      "term": "large",
+      "frequency": 7,
+      "specificity": 0.626419337187407,
+      "record_count": 12
+    },
+    {
+      "term": "suggest",
+      "frequency": 8,
+      "specificity": 0.6532125137753437,
+      "record_count": 11
+    },
+    {
+      "term": "rotation",
+      "frequency": 5,
+      "specificity": 0.6532125137753437,
+      "record_count": 11
+    },
+    {
+      "term": "work",
+      "frequency": 7,
+      "specificity": 0.6532125137753437,
+      "record_count": 11
+    },
+    {
+      "term": "calculate",
+      "frequency": 9,
+      "specificity": 0.6532125137753437,
+      "record_count": 11
+    },
+    {
+      "term": "term",
+      "frequency": 6,
+      "specificity": 0.6532125137753437,
+      "record_count": 11
+    },
+    {
+      "term": "volatile",
+      "frequency": 5,
+      "specificity": 0.6532125137753437,
+      "record_count": 11
+    },
+    {
+      "term": "timescale",
+      "frequency": 7,
+      "specificity": 0.6532125137753437,
+      "record_count": 11
+    },
+    {
+      "term": "like",
+      "frequency": 7,
+      "specificity": 0.6532125137753437,
+      "record_count": 11
+    },
+    {
+      "term": "detection",
+      "frequency": 8,
+      "specificity": 0.6532125137753437,
+      "record_count": 11
+    },
+    {
+      "term": "condition",
+      "frequency": 8,
+      "specificity": 0.6532125137753437,
+      "record_count": 11
+    },
+    {
+      "term": "explore",
+      "frequency": 9,
+      "specificity": 0.6532125137753437,
+      "record_count": 11
+    },
+    {
+      "term": "provide",
+      "frequency": 8,
+      "specificity": 0.6532125137753437,
+      "record_count": 11
+    },
+    {
+      "term": "feature",
+      "frequency": 9,
+      "specificity": 0.6532125137753437,
+      "record_count": 11
+    },
+    {
+      "term": "numerical",
+      "frequency": 10,
+      "specificity": 0.6532125137753437,
+      "record_count": 11
+    },
+    {
+      "term": "multi",
+      "frequency": 4,
+      "specificity": 0.6532125137753437,
+      "record_count": 11
+    },
+    {
+      "term": "triple",
+      "frequency": 2,
+      "specificity": 0.6532125137753437,
+      "record_count": 11
+    },
+    {
+      "term": "ploonet",
+      "frequency": 2,
+      "specificity": 0.6532125137753437,
+      "record_count": 11
+    },
+    {
+      "term": "candidate",
+      "frequency": 6,
+      "specificity": 0.682883184442564,
+      "record_count": 10
+    },
+    {
+      "term": "Solar",
+      "frequency": 7,
+      "specificity": 0.682883184442564,
+      "record_count": 10
+    },
+    {
+      "term": "System",
+      "frequency": 7,
+      "specificity": 0.682883184442564,
+      "record_count": 10
+    },
+    {
+      "term": "signal",
+      "frequency": 5,
+      "specificity": 0.682883184442564,
+      "record_count": 10
+    },
+    {
+      "term": "strong",
+      "frequency": 9,
+      "specificity": 0.682883184442564,
+      "record_count": 10
+    },
+    {
+      "term": "remain",
+      "frequency": 8,
+      "specificity": 0.682883184442564,
+      "record_count": 10
+    },
+    {
+      "term": "scenario",
+      "frequency": 9,
+      "specificity": 0.682883184442564,
+      "record_count": 10
+    },
+    {
+      "term": "discover",
+      "frequency": 8,
+      "specificity": 0.682883184442564,
+      "record_count": 10
+    },
+    {
+      "term": "decay",
+      "frequency": 3,
+      "specificity": 0.682883184442564,
+      "record_count": 10
+    },
+    {
+      "term": "mechanism",
+      "frequency": 8,
+      "specificity": 0.682883184442564,
+      "record_count": 10
+    },
+    {
+      "term": "affect",
+      "frequency": 8,
+      "specificity": 0.682883184442564,
+      "record_count": 10
+    },
+    {
+      "term": "short",
+      "frequency": 8,
+      "specificity": 0.682883184442564,
+      "record_count": 10
+    },
+    {
+      "term": "disruption",
+      "frequency": 3,
+      "specificity": 0.682883184442564,
+      "record_count": 10
+    },
+    {
+      "term": "dust",
+      "frequency": 4,
+      "specificity": 0.682883184442564,
+      "record_count": 10
+    }
+  ],
+  "groups": [
+    {
+      "id": "1",
+      "label": [
+        "exomoons",
+        "closein",
+        "giant",
+        "moons",
+        "orbital",
+        "decay"
+      ],
+      "papers": 8,
+      "references": [
+        "2019MNRAS.489.2313S",
+        "2019MNRAS.486.3963A",
+        "2017MNRAS.471.3019A",
+        "2012A&A...537A.128R",
+        "2006MNRAS.373.1227D"
+      ],
+      "citations": 139,
+      "downloads": 1437
+    },
+    {
+      "id": "2",
+      "label": [
+        "signatures",
+        "planetary",
+        "disruption",
+        "ionized",
+        "gas",
+        "accretion"
+      ],
+      "papers": 5,
+      "references": [
+        "2016ApJS..223...11B",
+        "2025ApJ...988...66A",
+        "2025ApJ...983...87L",
+        "2020A&A...633A.119Z",
+        "2019ApJ...879L..25I"
+      ],
+      "citations": 39,
+      "downloads": 692
+    },
+    {
+      "id": "3",
+      "label": [
+        "light",
+        "exorings",
+        "model",
+        "nontransiting",
+        "curve",
+        "ringed"
+      ],
+      "papers": 5,
+      "references": [
+        "2011ApJ...734..117S",
+        "2015ApJ...803L..14Z",
+        "2020AJ....159..131P",
+        "2016MNRAS.457.3988B",
+        "2015ApJ...800..126K"
+      ],
+      "citations": 107,
+      "downloads": 787
+    },
+    {
+      "id": "4",
+      "label": [
+        "meteoroid",
+        "geographical",
+        "distribution",
+        "earth",
+        "impact",
+        "assessing"
+      ],
+      "papers": 4,
+      "references": [
+        "2016Natur.530..303G",
+        "2013arXiv1303.1796Z",
+        "2011CSE....13b..22V",
+        "2007CSE.....9...90H",
+        "1996P&SS...44...65A"
+      ],
+      "citations": 40,
+      "downloads": 565
+    },
+    {
+      "id": "5",
+      "label": [
+        "spinorbit",
+        "gj",
+        "667c",
+        "composition",
+        "perturbations",
+        "effect"
+      ],
+      "papers": 2,
+      "references": [
+        "2013ApJ...764...27M",
+        "2012CeMDA.114..387W",
+        "2009CeMDA.104..257E"
+      ],
+      "citations": 8,
+      "downloads": 127
+    }
+  ],
+  "authors": [
+    {
+      "name": "Alvarado, J",
+      "group": "1",
+      "papers": [
+        "2015ApJ...803L..14Z",
+        "2017ascl.soft03008Z",
+        "2018dmss.confE..28S"
+      ],
+      "citations": 60,
+      "downloads": 145
+    },
+    {
+      "name": "Cuartas-Restrepo, P",
+      "group": "1",
+      "papers": [
+        "2019MNRAS.486L..69Z",
+        "2016MNRAS.463.1592C",
+        "2016ascl.soft09021C",
+        "2017RMxAC..49...70C",
+        "2014RMxAC..44R.130C",
+        "2014ebi..confP2.15C"
+      ],
+      "citations": 18,
+      "downloads": 308
+    },
+    {
+      "name": "Ferrin, I",
+      "group": "1",
+      "papers": [
+        "2018AJ....155..236Z",
+        "2018ascl.soft01002Z"
+      ],
+      "citations": 21,
+      "downloads": 205
+    },
+    {
+      "name": "Hoyos, J",
+      "group": "1",
+      "papers": [
+        "2014RMxAC..44R.130C",
+        "2014ebi..confP2.15C"
+      ],
+      "citations": 0,
+      "downloads": 0
+    },
+    {
+      "name": "Kipping, D",
+      "group": "1",
+      "papers": [
+        "2015ApJ...803L..14Z",
+        "2017ascl.soft03008Z"
+      ],
+      "citations": 60,
+      "downloads": 145
+    },
+    {
+      "name": "Melita, M",
+      "group": "1",
+      "papers": [
+        "2016MNRAS.463.1592C",
+        "2016ascl.soft09021C",
+        "2017RMxAC..49...70C",
+        "2014RMxAC..44R.130C",
+        "2014ebi..confP2.15C"
+      ],
+      "citations": 8,
+      "downloads": 127
+    },
+    {
+      "name": "Miloni, O",
+      "group": "1",
+      "papers": [
+        "2016MNRAS.463.1592C",
+        "2016ascl.soft09021C",
+        "2017RMxAC..49...70C"
+      ],
+      "citations": 8,
+      "downloads": 127
+    },
+    {
+      "name": "Ospina, J",
+      "group": "1",
+      "papers": [
+        "2019MNRAS.486L..69Z"
+      ],
+      "citations": 10,
+      "downloads": 181
+    },
+    {
+      "name": "Portilla, B",
+      "group": "1",
+      "papers": [
+        "2016ascl.soft09021C",
+        "2017RMxAC..49...70C",
+        "2014ebi..confP2.15C"
+      ],
+      "citations": 0,
+      "downloads": 0
+    },
+    {
+      "name": "Ramirez, C",
+      "group": "1",
+      "papers": [
+        "2017RMxAC..49Q.157S"
+      ],
+      "citations": 0,
+      "downloads": 0
+    },
+    {
+      "name": "Sanchez-Hernandez, O",
+      "group": "1",
+      "papers": [
+        "2018AJ....155..236Z",
+        "2018ascl.soft01002Z"
+      ],
+      "citations": 21,
+      "downloads": 205
+    },
+    {
+      "name": "Zuluaga, J",
+      "group": "1",
+      "papers": [
+        "2015ApJ...803L..14Z",
+        "2017MNRAS.471.3019A",
+        "2019MNRAS.489.2313S",
+        "2020MNRAS.492.3499S",
+        "2018AJ....155..236Z",
+        "2021MNRAS.506.2247A",
+        "2017MNRAS.472L.120S",
+        "2022MNRAS.512.1032S",
+        "2020MNRAS.496L..85S",
+        "2025A&A...693A.310V",
+        "2022A&C....4000623Z",
+        "2025ApJ...988...66A",
+        "2019MNRAS.486L..69Z",
+        "2016MNRAS.463.1592C",
+        "2018MNRAS.477.1970Z",
+        "2024A&A...691A..74S",
+        "2017RMxAC..49...79Z",
+        "2022ascl.soft05016Z",
+        "2017ascl.soft03008Z",
+        "2016ascl.soft09021C",
+        "2018ascl.soft01002Z",
+        "2017RMxAC..49Q.157S",
+        "2017RMxAC..49...70C",
+        "2018dmss.confE..28S",
+        "2014RMxAC..44R.130C",
+        "2014ebi..confP2.15C"
+      ],
+      "citations": 285,
+      "downloads": 2761
+    },
+    {
+      "name": "Agudelo, A",
+      "group": "2",
+      "papers": [
+        "2025A&A...700L..14S"
+      ],
+      "citations": 2,
+      "downloads": 170
+    },
+    {
+      "name": "Avila-Bravo, M",
+      "group": "2",
+      "papers": [
+        "2026A&A...714A.411G",
+        "2026epsc.conf.1072G"
+      ],
+      "citations": 1,
+      "downloads": 750
+    },
+    {
+      "name": "Charalambous, C",
+      "group": "2",
+      "papers": [
+        "2026A&A...714A.411G",
+        "2026epsc.conf.1072G"
+      ],
+      "citations": 1,
+      "downloads": 750
+    },
+    {
+      "name": "Cuello, N",
+      "group": "2",
+      "papers": [
+        "2020A&A...642A.224M",
+        "2019MNRAS.489.2313S",
+        "2022MNRAS.512.1032S",
+        "2025A&A...702A..85Z",
+        "2025A&A...694L...8S",
+        "2024Univ...10...64C",
+        "2024A&A...691A..74S",
+        "2025ApJ...985...36M",
+        "2025A&A...700L..14S",
+        "2026A&A...714A.411G",
+        "2026A&A...714A.231G",
+        "2024Univ...10..120C",
+        "2025yCat..37020085Z",
+        "2026A&A...715A.238S",
+        "2026RMxAC..60...71M",
+        "2018dmss.confE..28S",
+        "2026epsc.conf.1072G"
+      ],
+      "citations": 110,
+      "downloads": 3931
+    },
+    {
+      "name": "Duchene, G",
+      "group": "2",
+      "papers": [
+        "2026A&A...715A.238S"
+      ],
+      "citations": 0,
+      "downloads": 682
+    },
+    {
+      "name": "Gianuzzi, E",
+      "group": "2",
+      "papers": [
+        "2026A&A...714A.411G",
+        "2026A&A...714A.231G",
+        "2026epsc.conf.1072G"
+      ],
+      "citations": 2,
+      "downloads": 1372
+    },
+    {
+      "name": "Giuppone, C",
+      "group": "2",
+      "papers": [
+        "2020A&A...642A.224M",
+        "2019MNRAS.489.2313S",
+        "2022MNRAS.512.1032S",
+        "2026A&A...714A.231G"
+      ],
+      "citations": 72,
+      "downloads": 1173
+    },
+    {
+      "name": "Grane, R",
+      "group": "2",
+      "papers": [
+        "2026A&A...714A.411G",
+        "2026epsc.conf.1072G"
+      ],
+      "citations": 1,
+      "downloads": 750
+    },
+    {
+      "name": "Triaud, A",
+      "group": "2",
+      "papers": [
+        "2025A&A...702A..85Z",
+        "2026A&A...714A.411G",
+        "2025yCat..37020085Z",
+        "2026epsc.conf.1072G"
+      ],
+      "citations": 12,
+      "downloads": 1105
+    },
+    {
+      "name": "Bayo, A",
+      "group": "3",
+      "papers": [
+        "2020A&A...642A.224M",
+        "2022MNRAS.512.1032S",
+        "2020MNRAS.496L..85S",
+        "2026A&A...707A.222M",
+        "2026RMxAC..60...71M"
+      ],
+      "citations": 58,
+      "downloads": 667
+    },
+    {
+      "name": "Cuadra, J",
+      "group": "3",
+      "papers": [
+        "2020A&A...642A.224M",
+        "2022MNRAS.512.1032S",
+        "2024A&A...691A..74S",
+        "2025ApJ...985...36M",
+        "2026RMxAC..60...71M"
+      ],
+      "citations": 49,
+      "downloads": 661
+    },
+    {
+      "name": "Garrido-Deutelmoser, J",
+      "group": "3",
+      "papers": [
+        "2020A&A...642A.224M",
+        "2025ApJ...985...36M",
+        "2026RMxAC..60...71M"
+      ],
+      "citations": 33,
+      "downloads": 293
+    },
+    {
+      "name": "Guilera, O",
+      "group": "3",
+      "papers": [
+        "2025ApJ...985...36M",
+        "2026RMxAC..60...71M"
+      ],
+      "citations": 3,
+      "downloads": 147
+    },
+    {
+      "name": "Montesinos, M",
+      "group": "3",
+      "papers": [
+        "2020A&A...642A.224M",
+        "2022MNRAS.512.1032S",
+        "2020MNRAS.496L..85S",
+        "2024A&A...691A..74S",
+        "2026A&A...707A.222M",
+        "2025ApJ...985...36M",
+        "2025A&A...700L..14S",
+        "2026RMxAC..60...71M"
+      ],
+      "citations": 67,
+      "downloads": 1184
+    },
+    {
+      "name": "Olofsson, J",
+      "group": "3",
+      "papers": [
+        "2020A&A...642A.224M",
+        "2022MNRAS.512.1032S",
+        "2026RMxAC..60...71M"
+      ],
+      "citations": 42,
+      "downloads": 314
+    },
+    {
+      "name": "Ronco, M",
+      "group": "3",
+      "papers": [
+        "2025ApJ...985...36M",
+        "2026RMxAC..60...71M"
+      ],
+      "citations": 3,
+      "downloads": 147
+    },
+    {
+      "name": "Schreiber, M",
+      "group": "3",
+      "papers": [
+        "2025ApJ...985...36M",
+        "2026RMxAC..60...71M"
+      ],
+      "citations": 3,
+      "downloads": 147
+    },
+    {
+      "name": "Alvarado-Montes, J",
+      "group": "4",
+      "papers": [
+        "2017MNRAS.471.3019A",
+        "2019MNRAS.489.2313S",
+        "2020MNRAS.492.3499S",
+        "2021MNRAS.506.2247A",
+        "2017MNRAS.472L.120S",
+        "2022MNRAS.512.1032S",
+        "2020MNRAS.496L..85S",
+        "2025A&A...693A.310V",
+        "2022A&C....4000623Z",
+        "2025ApJ...988...66A",
+        "2024A&A...691A..74S",
+        "2022ascl.soft05016Z"
+      ],
+      "citations": 177,
+      "downloads": 1924
+    },
+    {
+      "name": "Ramirez, V",
+      "group": "4",
+      "papers": [
+        "2020MNRAS.492.3499S",
+        "2017MNRAS.472L.120S",
+        "2018dmss.confE..26R"
+      ],
+      "citations": 38,
+      "downloads": 339
+    },
+    {
+      "name": "Schwab, C",
+      "group": "4",
+      "papers": [
+        "2021MNRAS.506.2247A",
+        "2022MNRAS.512.1032S",
+        "2025ApJ...988...66A"
+      ],
+      "citations": 38,
+      "downloads": 522
+    },
+    {
+      "name": "Spitler, L",
+      "group": "4",
+      "papers": [
+        "2021MNRAS.506.2247A",
+        "2022MNRAS.512.1032S"
+      ],
+      "citations": 28,
+      "downloads": 299
+    }
+  ],
+  "results": [
+    {
+      "bibcode": "2025A&A...702A..85Z",
+      "date": "2025-10",
+      "title": "Two warm Earth-sized exoplanets and an Earth-sized candidate in the M5V-M6V binary system TOI-2267",
+      "reads": 354,
+      "citations": 11
+    },
+    {
+      "bibcode": "2025ApJ...988...66A",
+      "date": "2025-07",
+      "title": "Orbital Decay of the Ultra-hot Jupiter TOI-2109b: Tidal Constraints and Transit-timing Analysis",
+      "reads": 223,
+      "citations": 10
+    },
+    {
+      "bibcode": "2025A&A...700L..14S",
+      "date": "2025-08",
+      "title": "Volatile enrichment in low-mass planets as signatures of past planetary disruption",
+      "reads": 170,
+      "citations": 2
+    },
+    {
+      "bibcode": "2025A&A...694L...8S",
+      "date": "2025-02",
+      "title": "Extreme exomoons in WASP-49 Ab: Dynamics and detectability",
+      "reads": 156,
+      "citations": 10
+    },
+    {
+      "bibcode": "2015ApJ...803L..14Z",
+      "date": "2015-04",
+      "title": "A Novel Method for Identifying Exoplanetary Rings",
+      "reads": 144,
+      "citations": 60
+    },
+    {
+      "bibcode": "2025ApJ...985...36M",
+      "date": "2025-05",
+      "title": "Ionized Envelopes Around Protoplanets and the Role of Radiative Feedback in Gas Accretion",
+      "reads": 147,
+      "citations": 3
+    },
+    {
+      "bibcode": "2025A&A...693A.310V",
+      "date": "2025-01",
+      "title": "A general polarimetric model for transiting and nontransiting ringed exoplanets",
+      "reads": 132,
+      "citations": 11
+    },
+    {
+      "bibcode": "2024A&A...691A..74S",
+      "date": "2024-11",
+      "title": "The missing rings around Solar System moons",
+      "reads": 200,
+      "citations": 4
+    },
+    {
+      "bibcode": "2022MNRAS.512.1032S",
+      "date": "2022-05",
+      "title": "Cronomoons: origin, dynamics, and light-curve features of ringed exomoons",
+      "reads": 168,
+      "citations": 12
+    },
+    {
+      "bibcode": "2026A&A...707A.222M",
+      "date": "2026-03",
+      "title": "Observational signatures of planetary tidal disruption events around solar-mass stars",
+      "reads": 229,
+      "citations": 4
+    },
+    {
+      "bibcode": "2024Univ...10...64C",
+      "date": "2024-01",
+      "title": "Alpha Centauri: Disc Dynamics, Planet Stability, Detectability",
+      "reads": 298,
+      "citations": 6
+    },
+    {
+      "bibcode": "2020A&A...642A.224M",
+      "date": "2020-10",
+      "title": "Dust trapping around Lagrangian points in protoplanetary disks",
+      "reads": 146,
+      "citations": 30
+    },
+    {
+      "bibcode": "2019MNRAS.489.2313S",
+      "date": "2019-10",
+      "title": "Ploonets: formation, evolution, and detectability of tidally detached exomoons",
+      "reads": 237,
+      "citations": 29
+    },
+    {
+      "bibcode": "2022A&C....4000623Z",
+      "date": "2022-07",
+      "title": "The bright side of the light curve: A general photometric model of non-transiting exorings",
+      "reads": 187,
+      "citations": 11
+    },
+    {
+      "bibcode": "2020MNRAS.492.3499S",
+      "date": "2020-03",
+      "title": "Can close-in giant exoplanets preserve detectable moons?",
+      "reads": 139,
+      "citations": 24
+    },
+    {
+      "bibcode": "2017MNRAS.471.3019A",
+      "date": "2017-11",
+      "title": "The effect of close-in giant planets' evolution on tidal-induced migration of exomoons",
+      "reads": 183,
+      "citations": 34
+    },
+    {
+      "bibcode": "2021MNRAS.506.2247A",
+      "date": "2021-09",
+      "title": "The impact of tidal friction evolution on the orbital decay of ultra-short-period planets",
+      "reads": 131,
+      "citations": 16
+    },
+    {
+      "bibcode": "2020MNRAS.496L..85S",
+      "date": "2020-07",
+      "title": "Scattered light may reveal the existence of ringed exoplanets",
+      "reads": 124,
+      "citations": 12
+    },
+    {
+      "bibcode": "2018AJ....155..236Z",
+      "date": "2018-06",
+      "title": "A General Method for Assessing the Origin of Interstellar Small Bodies: The Case of 1I/2017 U1 (‘Oumuamua)",
+      "reads": 205,
+      "citations": 21
+    },
+    {
+      "bibcode": "2017MNRAS.472L.120S",
+      "date": "2017-11",
+      "title": "Anomalous light curves of young tilted exorings",
+      "reads": 200,
+      "citations": 13
+    },
+    {
+      "bibcode": "2026A&A...714A.411G",
+      "date": "2026-10",
+      "title": "Stability of circumbinary planets: The role of binary properties and migration scenarios",
+      "reads": 750,
+      "citations": 1
+    },
+    {
+      "bibcode": "2019MNRAS.486L..69Z",
+      "date": "2019-06",
+      "title": "Can we predict the impact conditions of metre-sized meteoroids?",
+      "reads": 181,
+      "citations": 10
+    },
+    {
+      "bibcode": "2016MNRAS.463.1592C",
+      "date": "2016-12",
+      "title": "Spin-orbit evolution of the GJ 667C system: the effect of composition and other planets' perturbations",
+      "reads": 127,
+      "citations": 8
+    },
+    {
+      "bibcode": "2026A&A...714A.231G",
+      "date": "2026-10",
+      "title": "Circumbinary planets in coplanar triple-star systems: I. Minimum eccentricity variation region",
+      "reads": 622,
+      "citations": 1
+    },
+    {
+      "bibcode": "2025yCat..37020085Z",
+      "date": "2025-10",
+      "title": "VizieR Online Data Catalog: TOI-2267 light curves (Zuniga-Fernandez+, 2025)",
+      "reads": 1,
+      "citations": 0
+    },
+    {
+      "bibcode": "2024Univ...10..120C",
+      "date": "2024-03",
+      "title": "Correction: Cuello, N.; Sucerquia, M. Alpha Centauri: Disc Dynamics, Planet Stability, Detectability. Universe 2024, 10, 64",
+      "reads": 0,
+      "citations": 1
+    },
+    {
+      "bibcode": "2018MNRAS.477.1970Z",
+      "date": "2018-06",
+      "title": "Towards a theoretical determination of the geographical probability distribution of meteoroid impacts on Earth",
+      "reads": 179,
+      "citations": 7
+    },
+    {
+      "bibcode": "2022ascl.soft05016Z",
+      "date": "2022-05",
+      "title": "Pryngles: PlanetaRY spaNGLES",
+      "reads": 0,
+      "citations": 1
+    },
+    {
+      "bibcode": "2026A&A...715A.238S",
+      "date": "2026-11",
+      "title": "Binary tidal evolution as a sculptor of circumbinary planet architectures",
+      "reads": 682,
+      "citations": 0
+    },
+    {
+      "bibcode": "2018dmss.confE..26R",
+      "date": "2018-07",
+      "title": "Constraints for Exomoon Detectability via Tidal Migration",
+      "reads": 0,
+      "citations": 1
+    },
+    {
+      "bibcode": "2017ascl.soft03008Z",
+      "date": "2017-03",
+      "title": "exorings: Exoring Transit Properties",
+      "reads": 1,
+      "citations": 0
+    },
+    {
+      "bibcode": "2016ascl.soft09021C",
+      "date": "2016-09",
+      "title": "TIDEV: Tidal Evolution package",
+      "reads": 0,
+      "citations": 0
+    },
+    {
+      "bibcode": "2017RMxAC..49...79Z",
+      "date": "2017-07",
+      "title": "An Approximation to a Geographical and Temporal Distribution of Meteoroid Impacts on Earth",
+      "reads": 0,
+      "citations": 2
+    },
+    {
+      "bibcode": "2018ascl.soft01002Z",
+      "date": "2018-01",
+      "title": "iWander: Dynamics of interstellar wanderers",
+      "reads": 0,
+      "citations": 0
+    },
+    {
+      "bibcode": "2017RMxAC..49Q.157S",
+      "date": "2017-07",
+      "title": "The behavior of the planetary rings under the Kozai Mechanism",
+      "reads": 0,
+      "citations": 0
+    },
+    {
+      "bibcode": "2017RMxAC..49...70C",
+      "date": "2017-07",
+      "title": "Spin-Orbit Evolution of GJ 667C system: Effects of composition and perturbations",
+      "reads": 0,
+      "citations": 0
+    },
+    {
+      "bibcode": "2026RMxAC..60...71M",
+      "date": "2026-04",
+      "title": "Three-Dimensional Modeling of Supersonic Gas Accretion and Ionized Envelope Dynamics in Jupiter-like Planets",
+      "reads": 0,
+      "citations": 0
+    },
+    {
+      "bibcode": "2019PhDT.......184S",
+      "date": "2019-00",
+      "title": "Adventures in Pandora's land. Evolution, behavior and detection of moons and rings around close-in exoplanets",
+      "reads": 0,
+      "citations": 0
+    },
+    {
+      "bibcode": "2018dmss.confE..28S",
+      "date": "2018-07",
+      "title": "Ploonets: Shadows of a Co-Orbital Transiting Companion",
+      "reads": 0,
+      "citations": 0
+    },
+    {
+      "bibcode": "2014RMxAC..44R.130C",
+      "date": "2014-10",
+      "title": "Tidal, thermal and magnetic evolution of terrestrial exoplanets in the habitable zone of dwarf stars",
+      "reads": 0,
+      "citations": 0
+    },
+    {
+      "bibcode": "2014ebi..confP2.15C",
+      "date": "2014-03",
+      "title": "The Spin-Orbit Evolution of the GJ 667C System",
+      "reads": 0,
+      "citations": 0
+    },
+    {
+      "bibcode": "2026epsc.conf.1072G",
+      "date": "2026-09",
+      "title": "Stability of circumbinary multi-planet systems",
+      "reads": 0,
+      "citations": 0
+    }
+  ]
+}

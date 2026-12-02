@@ -29,3 +29,14 @@ Mario explicitly requested publication of his CV PDF on 2026-12-02. The exact pr
 Research categories are explicitly curated by BibTeX key in `data/research-topics.json`. Each card lists every journal article assigned to that category, newest first. Corrections, theses, software, datasets and conference contributions are labelled as related resources. Shared-topic articles can appear in more than one category. The atlas reading list and publication filters use the same assignments. The tidal-evolution category also includes the 2021 article on orbital decay of ultra-short-period planets; unrelated planetary dynamics records remain available in the full catalogue.
 
 Research heading supplied by Mario: “Gravity connects bodies. Light tells stories.” Spanish edition: “La gravedad conecta cuerpos. La luz cuenta historias.”
+
+## Native SciX visualisations · 2026-12-02
+
+Source query: `author:"M. Sucerquia"`, astrophysics discipline. Original downloads are preserved in `data/scix/2026-12-02/` and served with each visualisation. The interface adapts these exports to the website design; it is not an embedded/live SciX application.
+
+- `word-cloud.csv`: 100 terms. The frequency view uses the column named `Total Occurrences` in the export, while the specificity view uses `Idf`. The original `Record Count` column is also preserved. These scores are not citation measures; case variants are not silently merged.
+- `paper-network.csv`: 5 groups, totalling 24 records, with labels, principal reference IDs, citations and download counts. The complete search contains 42 records. The export does not include per-paper membership or a reference-edge list, so the website shows selectable group summaries and links to the full SciX paper network. It does not derive citation links from title similarity.
+- `author-network.csv`: 33 coauthors (the query author is not a CSV row). Colours use the supplied collaboration-group IDs. Paper lists are all subsets of the 42-record results export. The graph centres the query author; optional coauthor links require at least two intersecting listed paper IDs. Names and aliases remain as exported.
+- `results-graph.csv`: all 42 query records, with publication month, title, citations and recent read counts. Total exported citations equal 355, independently matching the metrics snapshot. The SciX Results Graph labels the read series as a 90-day count. Unknown publication days are not invented; the website plots publication month.
+
+Each view has a source CSV, accessible table and link back to the matching SciX visualisation. Primary method descriptions: https://scixplorer.org/scixhelp/actions-scix/ and https://ui.adsabs.harvard.edu/help/actions/visualize. The native UI and exports were inspected directly; the graphs are dated snapshots.
