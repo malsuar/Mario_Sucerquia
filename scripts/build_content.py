@@ -21,11 +21,7 @@ SITE = json.loads((ROOT / 'data/site.json').read_text())
 SCIENCE = 'https://nicolascuello.github.io/Stellar-MADE/'
 SCIX = METRICS['url']
 ORCID = 'https://orcid.org/0000-0002-8065-4199'
-DISRUPTION_DOIS = (
-    '10.3847/1538-4357/ade057',
-    '10.1051/0004-6361/202558389',
-    '10.1051/0004-6361/202555923',
-)
+RESEARCH_TOPICS = json.loads((ROOT / 'data/research-topics.json').read_text())
 
 
 def latex_plain(value: str) -> str:
@@ -96,18 +92,7 @@ def read_bibtex() -> list[dict]:
                 'inproceedings': 'conference', 'phdthesis': 'thesis'}.get(source_kind, 'other')
         if title.lower().startswith('correction:'):
             kind = 'correction'
-        title_lower = title.lower()
-        topics = []
-        if any(s in title_lower for s in ('moon', 'ploonet', 'pandora')):
-            topics.append('moons')
-        if any(s in title_lower for s in ('ring', 'pryngles')):
-            topics.append('rings')
-        if any(s in title_lower for s in ('binary', 'triple', 'centauri')):
-            topics.append('multiple')
-        if fields.get('doi') in DISRUPTION_DOIS:
-            topics.append('disruption')
-        if not topics:
-            topics.append('dynamics')
+        topics = [topic for topic, keys in RESEARCH_TOPICS.items() if match[2] in keys] or ['dynamics']
         journal_map = {r'\aap': 'Astronomy & Astrophysics', r'\apj': 'The Astrophysical Journal',
                        r'\apjl': 'The Astrophysical Journal Letters', r'\aj': 'The Astronomical Journal',
                        r'\mnras': 'MNRAS'}
@@ -121,6 +106,10 @@ def read_bibtex() -> list[dict]:
                            arxiv=fields.get('eprint', '') if fields.get('archiveprefix', '').lower() == 'arxiv' else '',
                            adsurl=fields.get('adsurl', ''), raw=raw))
     assert len({p['id'] for p in result}) == len(result), 'Duplicate BibTeX keys'
+    known_keys = {p['id'] for p in result}
+    for topic, keys in RESEARCH_TOPICS.items():
+        assert len(keys) == len(set(keys)), f'Duplicate entries in research category: {topic}'
+        assert set(keys) <= known_keys, f'Unknown bibliography keys in category: {topic}'
     dois = [p['doi'] for p in result if p['doi']]
     assert len(set(dois)) == len(dois), 'Duplicate DOI'
     return sorted(result, key=lambda p: (-p['year'], p['kind'] != 'article', p['title']))
@@ -202,12 +191,31 @@ def publication_html(pub: dict, tr) -> str:
     <button class="copy-button js-only" data-copy-bibtex>{tr('Copy citation', 'Copiar referencia')}</button> <span class="status" role="status"></span></details></div></article>'''
 
 
+def research_links(records: list[dict], tr, *, resources: bool = False) -> str:
+    """Use complete catalogue entries so research cards and filters stay in sync."""
+    kind_labels = {
+        'correction': tr('Correction', 'Corrección'),
+        'software': 'Software',
+        'dataset': tr('Dataset', 'Datos'),
+        'conference': tr('Conference contribution', 'Congreso'),
+        'thesis': tr('Thesis', 'Tesis'),
+        'other': tr('Other', 'Otro'),
+    }
+    items = []
+    for paper in records:
+        url = f'https://doi.org/{paper["doi"]}' if paper['doi'] else paper['adsurl']
+        label = f'{paper["title"]} · {paper["year"]}'
+        link = f'<a href="{ESC(url)}">{ESC(label)}</a>' if url else ESC(label)
+        kind = f'<span class="badge">{kind_labels[paper["kind"]]}</span>' if resources else ''
+        items.append(f'<li>{link}{kind}</li>')
+    return '<ul class="research-publications">' + ''.join(items) + '</ul>'
+
+
 def build_body(lang: str, publications: list[dict]) -> str:
     def tr(en, es): return es if lang == 'es' else en
     system_names = {'multiple': tr('Multiple stars', 'Estrellas múltiples'), 'moons': tr('Moons', 'Lunas'), 'rings': tr('Rings', 'Anillos'), 'disruption': tr('Disruption', 'Disrupción')}
-    papers_by_doi = {paper['doi']: paper for paper in publications if paper['doi']}
-    disruption_papers = [papers_by_doi[doi] for doi in DISRUPTION_DOIS]
-    disruption_links = [(paper['doi'], f"{paper['title']} · {paper['year']}") for paper in disruption_papers]
+    category_papers = {topic: [paper for paper in publications if topic in paper['topics'] and paper['kind'] == 'article'] for topic in system_names}
+    category_resources = {topic: [paper for paper in publications if topic in paper['topics'] and paper['kind'] != 'article'] for topic in system_names}
     system_descriptions = {
         'multiple': tr('How do planets survive when their stars evolve? I study orbital stability, tidal evolution and the architectures of circumbinary systems.', '¿Cómo sobreviven los planetas cuando sus estrellas evolucionan? Estudio la estabilidad orbital, la evolución de mareas y las arquitecturas circumbinarias.'),
         'moons': tr('What happens to a moon as its planet migrates? I investigate satellite survival, tidal detachment and possible observational signatures.', '¿Qué le sucede a una luna cuando su planeta migra? Investigo su supervivencia, el desprendimiento por mareas y sus posibles señales observables.'),
@@ -215,30 +223,34 @@ def build_body(lang: str, publications: list[dict]) -> str:
         'disruption': tr('What happens as a giant planet approaches its star? I study tidal orbital evolution, the observable signatures of planetary disruption and the fate of the expelled gas.', '¿Qué sucede cuando un planeta gigante se acerca a su estrella? Estudio la evolución orbital por mareas, las señales observables de su disrupción y el destino del gas expulsado.')}
     explorer_graphics = ''.join(f'<div data-system-graphic="{key}" {"hidden" if key != "multiple" else ""}>{orbital_svg(key)}</div>' for key in system_names)
     explorer_buttons = ''.join(f'<button data-system-button="{key}" aria-pressed="{str(key == "multiple").lower()}" aria-controls="system-{key}">{label}</button>' for key,label in system_names.items())
-    related_papers = f'''<details class="atlas-papers"><summary>{tr('Related papers (3)', 'Artículos relacionados (3)')}</summary><ul>{''.join(f'<li><a href="https://doi.org/{doi}">{ESC(label)}</a></li>' for doi, label in disruption_links)}</ul></details>'''
+    disruption_count = len(category_papers['disruption'])
+    related_papers = f'''<details class="atlas-papers"><summary>{tr('Related papers', 'Artículos relacionados')} ({disruption_count})</summary>{research_links(category_papers['disruption'], tr)}</details>'''
     explorer_panels = ''.join(f'''<div id="system-{key}" data-system-panel="{key}" {"hidden" if key != "multiple" else ""}><h2>{tr('Tides & disruption', 'Mareas y disrupción') if key == 'disruption' else label}</h2><p>{system_descriptions[key]}</p>{related_papers if key == 'disruption' else ''}</div>''' for key, label in system_names.items())
     research_cards = []
     projects = [
         ('multiple', tr('A planet. More than one sun.', 'Un planeta. Más de un sol.'),
          tr('Binary tides and distant stellar companions reshape the orbits available to planets. My work connects this evolution with the architectures we can observe.', 'Las mareas binarias y las estrellas compañeras transforman las órbitas disponibles para los planetas. Mi trabajo conecta esa evolución con las arquitecturas observables.'),
          tr('The changing gravitational environment is part of the problem: stability boundaries evolve with the binary. In triple systems, a distant companion can also excite planetary eccentricity.', 'El entorno gravitatorio cambia: los límites de estabilidad evolucionan con la binaria. En sistemas triples, una estrella distante también puede excitar la excentricidad planetaria.'),
-         [('10.1051/0004-6361/202659976', 'Binary tidal evolution · 2026'), ('10.1051/0004-6361/202661948', 'Circumbinary planets in triple-star systems · 2026')]),
+         ),
         ('moons', tr('The lives of distant moons.', 'La vida de las lunas lejanas.'),
          tr('From tidally detached ploonets to ringed cronomoons, I explore how satellites evolve and what their presence could reveal in astronomical observations.', 'Desde los ploonets desprendidos por mareas hasta las cronomoons con anillos, exploro la evolución de los satélites y sus posibles señales astronómicas.'),
          tr('Ploonets and cronomoons are theoretical scenarios, not confirmed detections. Dynamical modelling helps identify where such objects could survive and how to search for them.', 'Los ploonets y las cronomoons son escenarios teóricos, no detecciones confirmadas. Los modelos dinámicos ayudan a identificar dónde podrían sobrevivir y cómo buscarlos.'),
-         [('10.1093/mnras/stz2110', 'Ploonets · 2019'), ('10.1093/mnras/stab3531', 'Cronomoons · 2022'), ('10.1051/0004-6361/202452968', 'Extreme exomoons in WASP-49 Ab · 2025')]),
+         ),
         ('rings', tr('Worlds beyond the silhouette.', 'Mundos más allá de la silueta.'),
          tr('Rings can alter a transit and scatter starlight. I develop models that link ring geometry and dynamics to photometric and polarimetric observables.', 'Los anillos pueden modificar un tránsito y dispersar luz estelar. Desarrollo modelos que conectan su geometría y dinámica con observables fotométricos y polarimétricos.'),
          tr('A ring signature depends on viewing geometry as well as physical properties. Combining transit and scattered-light predictions provides complementary ways to investigate these systems.', 'La señal de un anillo depende de la geometría de observación y de sus propiedades físicas. Los tránsitos y la luz dispersada ofrecen vías complementarias para investigar estos sistemas.'),
-         [('10.1093/mnrasl/slaa080', 'Scattered light and ringed planets · 2020'), ('10.1051/0004-6361/202347194', 'A general polarimetric model · 2025')]),
+         ),
         ('disruption', tr('From orbital decay to planetary disruption.', 'Del decaimiento orbital a la disrupción planetaria.'),
          tr('I investigate how tides reshape close-in planetary orbits, how disrupted giants produce luminous transients, and how their expelled gas may enrich outer planets.', 'Investigo cómo las mareas transforman las órbitas de los planetas cercanos, cómo los gigantes en disrupción producen transitorios luminosos y cómo el gas expulsado puede enriquecer planetas exteriores.'),
          tr('TOI-2109b constrains tidal dissipation and possible orbital decay. Hydrodynamic models predict emission from planetary debris and test whether expelled hydrogen and helium can form transient atmospheres on outer low-mass worlds.', 'TOI-2109b permite restringir la disipación de mareas y su posible decaimiento orbital. Los modelos hidrodinámicos predicen la emisión de los restos planetarios y exploran si el hidrógeno y el helio expulsados pueden formar atmósferas transitorias en mundos exteriores de baja masa.'),
-         disruption_links)
+         )
     ]
-    for key,title,description,detail,links in projects:
+    for key,title,description,detail in projects:
+        papers = category_papers[key]
+        resources = category_resources[key]
+        supporting = f'<h4>{tr("Related resources", "Otros recursos relacionados")}</h4>{research_links(resources, tr, resources=True)}' if resources else ''
         research_cards.append(f'''<article class="research-card" id="research-{key}">{orbital_svg(key, small=True)}<span class="label">{system_names[key]}</span><h3>{title}</h3><p>{description}</p>
-        <details><summary>{tr('Explore the research', 'Explorar la investigación')}</summary><p>{detail}</p>{''.join(f'<a href="https://doi.org/{doi}">{label}</a>' for doi,label in links)}</details></article>''')
+        <details><summary>{tr('Explore the research', 'Explorar la investigación')} <span class="badge">{len(papers)} {tr('papers', 'artículos')}</span></summary><p>{detail}</p>{research_links(papers, tr)}{supporting}</details></article>''')
     bars = ''.join(f'''<button class="year-bar" style="--ref:{row['refereed']};--other-count:{row['other']}" data-year="{row['year']}" data-refereed="{row['refereed']}" data-other="{row['other']}" aria-label="{row['year']}: {row['refereed']} {tr('refereed', 'arbitrados')}, {row['other']} {tr('other records', 'otros registros')}"><span class="count">{row['refereed']+row['other']}</span><span class="stack"><span class="segment other"></span><span class="segment refereed"></span></span><span class="year">{row['year']}</span></button>''' for row in METRICS['annual'])
     table_rows = ''.join(f'<tr><th scope="row">{r["year"]}</th><td>{r["refereed"]}</td><td>{r["other"]}</td><td>{r["refereed"]+r["other"]}</td></tr>' for r in METRICS['annual'])
     kind_options = [('article',tr('Journal articles','Artículos de revista')), ('correction',tr('Corrections','Correcciones')), ('software','Software'), ('dataset',tr('Datasets','Datos')), ('conference',tr('Conferences','Congresos')), ('thesis',tr('Theses','Tesis'))]
@@ -271,7 +283,7 @@ def build_body(lang: str, publications: list[dict]) -> str:
 {explorer_graphics}<p class="schematic-note">{tr('Schematic illustration · not to scale','Ilustración esquemática · sin escala')}</p>
 <div class="system-buttons js-only" role="group" aria-label="{tr('Choose a system','Elegir un sistema')}">{explorer_buttons}</div><div class="explorer-caption" aria-live="polite">{explorer_panels}</div></div></section>
 <div class="intro-line"><span>{tr('Celestial mechanics. Numerical experiments. Observable signatures.','Mecánica celeste. Experimentos numéricos. Señales observables.')}</span><a href="{ORCID}">ORCID 0000-0002-8065-4199</a></div>
-<section class="section" id="research"><div class="section-heading"><div><p class="eyebrow">{tr('Research','Investigación')}</p><h2>{tr('Gravity connects the story.','La gravedad conecta la historia.')}</h2></div><p class="section-intro">{tr('From a satellite’s orbit to a planetary system with multiple suns: understanding how worlds evolve, and how we might find them.','Desde la órbita de un satélite hasta un sistema con varios soles: comprender cómo evolucionan los mundos y cómo podríamos encontrarlos.')}</p></div><div class="research-grid">{''.join(research_cards)}</div></section></div>
+<section class="section" id="research"><div class="section-heading"><div><p class="eyebrow">{tr('Research','Investigación')}</p><h2 class="research-title"><span>{tr('Gravity connects bodies.','La gravedad conecta cuerpos.')}</span> <span>{tr('Light tells stories.','La luz cuenta historias.')}</span></h2></div><p class="section-intro">{tr('From a satellite’s orbit to a planetary system with multiple suns: understanding how worlds evolve, and how we might find them.','Desde la órbita de un satélite hasta un sistema con varios soles: comprender cómo evolucionan los mundos y cómo podríamos encontrarlos.')}</p></div><div class="research-grid">{''.join(research_cards)}</div></section></div>
 <div class="metrics-section"><section class="wrap section" id="impact"><div class="section-heading"><div><p class="eyebrow">{tr('Research in perspective','La investigación en perspectiva')}</p><h2>{tr('A growing body of work.','Una trayectoria en construcción.')}</h2></div><p class="section-intro">{tr('A dated view of the publication record, with its source and scope made explicit.','Una mirada a la producción científica, con fecha, fuente y alcance explícitos.')}</p></div>
 <div class="metrics"><div class="metric"><strong>{METRICS["refereed"]}</strong><span>{tr('Refereed records','Registros arbitrados')}</span><small>{tr('SciX classification','Clasificación de SciX')}</small></div><div class="metric"><strong>{METRICS["citations"]}</strong><span>{tr('Total citations','Citas totales')}</span><small>{tr('Across all 42 search records','En los 42 registros de la búsqueda')}</small></div><div class="metric"><strong>{METRICS["h_index"]}</strong><span>{tr('h-index','Índice h')}</span><small>NASA ADS / SciXplorer</small></div><div class="metric"><strong>{len(METRICS["annual"])}</strong><span>{tr('Years covered','Años de cobertura')}</span><small>2014–2026</small></div></div>
 <figure class="chart-card"><div class="chart-header"><h3>{tr('Publications over time','Producción a lo largo del tiempo')}</h3><div class="chart-tabs js-only" role="group" aria-label="{tr('Chart series','Series del gráfico')}"><button data-chart-mode="all" aria-pressed="true">{tr('All records','Todos')}</button><button data-chart-mode="refereed" aria-pressed="false">{tr('Refereed only','Arbitrados')}</button></div></div>

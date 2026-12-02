@@ -23,3 +23,9 @@ Research diagrams are schematic, not integrations or measured systems. No pictur
 The fourth atlas category and its three related papers were requested by Mario. The repeated observational-signatures link is included only once. Descriptions were checked against the primary abstracts at https://arxiv.org/abs/2505.18941, https://arxiv.org/abs/2601.12501 and https://arxiv.org/abs/2507.11693. TOI-2109b is described as constraining tidal dissipation and possible orbital decay; it is not presented as a confirmed planetary disruption. The other papers model disruption observables and volatile transfer, respectively.
 
 Mario explicitly requested publication of his CV PDF on 2026-12-02. The exact provided PDF is served as `assets/Mario-Sucerquia-CV.pdf`, with the authoritative public copy in `public/assets/`. The original local source is not committed separately.
+
+## Expanded Research reading lists · 2026-12-02
+
+Research categories are explicitly curated by BibTeX key in `data/research-topics.json`. Each card lists every journal article assigned to that category, newest first. Corrections, theses, software, datasets and conference contributions are labelled as related resources. Shared-topic articles can appear in more than one category. The atlas reading list and publication filters use the same assignments. The tidal-evolution category also includes the 2021 article on orbital decay of ultra-short-period planets; unrelated planetary dynamics records remain available in the full catalogue.
+
+Research heading supplied by Mario: “Gravity connects bodies. Light tells stories.” Spanish edition: “La gravedad conecta cuerpos. La luz cuenta historias.”
