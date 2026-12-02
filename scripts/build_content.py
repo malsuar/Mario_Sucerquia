@@ -224,9 +224,7 @@ def build_body(lang: str, publications: list[dict], scix_data: dict) -> str:
         'disruption': tr('What happens as a giant planet approaches its star? I study tidal orbital evolution, the observable signatures of planetary disruption and the fate of the expelled gas.', '¿Qué sucede cuando un planeta gigante se acerca a su estrella? Estudio la evolución orbital por mareas, las señales observables de su disrupción y el destino del gas expulsado.')}
     explorer_graphics = ''.join(f'<div data-system-graphic="{key}" {"hidden" if key != "multiple" else ""}>{orbital_svg(key)}</div>' for key in system_names)
     explorer_buttons = ''.join(f'<button data-system-button="{key}" aria-pressed="{str(key == "multiple").lower()}" aria-controls="system-{key}">{label}</button>' for key,label in system_names.items())
-    disruption_count = len(category_papers['disruption'])
-    related_papers = f'''<details class="atlas-papers"><summary>{tr('Related papers', 'Artículos relacionados')} ({disruption_count})</summary>{research_links(category_papers['disruption'], tr)}</details>'''
-    explorer_panels = ''.join(f'''<div id="system-{key}" data-system-panel="{key}" {"hidden" if key != "multiple" else ""}><h2>{tr('Tides & disruption', 'Mareas y disrupción') if key == 'disruption' else label}</h2><p>{system_descriptions[key]}</p>{related_papers if key == 'disruption' else ''}</div>''' for key, label in system_names.items())
+    explorer_panels = ''.join(f'''<div id="system-{key}" data-system-panel="{key}" {"hidden" if key != "multiple" else ""}><h2>{tr('Tides & disruption', 'Mareas y disrupción') if key == 'disruption' else label}</h2><p>{system_descriptions[key]}</p></div>''' for key, label in system_names.items())
     research_cards = []
     projects = [
         ('multiple', tr('A planet. More than one sun.', 'Un planeta. Más de un sol.'),
