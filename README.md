@@ -35,7 +35,7 @@ Astro compilation is a separate optional build path; the current static deployme
 - Update the bilingual biography, teaching and research text in `scripts/build_content.py`.
 - Curate category membership by BibTeX key in `data/research-topics.json`. The complete Research reading lists and topic filters are generated from these assignments; journal articles and other resources are labelled separately.
 - Metrics are a dated snapshot in `data/metrics.json`. Preserve the source query, date and scope. Update the original annual CSV and JSON together; do not infer citation history or mix query scopes. Headline figures are read from JSON; the explanatory prose also needs updating for a new snapshot.
-- The four SciX visualisations use original exports in `data/scix/2026-12-02/`, processed by `scripts/scix_visuals.py`. Keep their query and snapshot date together. The paper-network CSV contains group summaries and principal references, not individual-paper edges; the site does not fabricate those edges. Author links are calculated from shared paper IDs in the author-network export.
+- The connections section links directly to the SciX author search. Earlier visualisation exports remain preserved in `data/scix/2026-12-02/`; the page does not load their charts or scripts.
 - Source provenance and limitations are documented in `data/sources.md`.
 
 ## Accessibility

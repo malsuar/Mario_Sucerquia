@@ -13,7 +13,6 @@ import re
 import shutil
 import unicodedata
 from urllib.parse import urljoin
-from scix_visuals import prepare_data, render_explorer
 
 ROOT = Path(__file__).resolve().parents[1]
 ESC = html.escape
@@ -212,7 +211,7 @@ def research_links(records: list[dict], tr, *, resources: bool = False) -> str:
     return '<ul class="research-publications">' + ''.join(items) + '</ul>'
 
 
-def build_body(lang: str, publications: list[dict], scix_data: dict) -> str:
+def build_body(lang: str, publications: list[dict]) -> str:
     def tr(en, es): return es if lang == 'es' else en
     system_names = {'multiple': tr('Multiple stars', 'Estrellas múltiples'), 'moons': tr('Moons', 'Lunas'), 'rings': tr('Rings', 'Anillos'), 'disruption': tr('Disruption', 'Disrupción')}
     category_papers = {topic: [paper for paper in publications if topic in paper['topics'] and paper['kind'] == 'article'] for topic in system_names}
@@ -287,7 +286,7 @@ def build_body(lang: str, publications: list[dict], scix_data: dict) -> str:
 <div class="metrics"><div class="metric"><strong>{METRICS["refereed"]}</strong><span>{tr('Refereed records','Registros arbitrados')}</span><small>{tr('SciX classification','Clasificación de SciX')}</small></div><div class="metric"><strong>{METRICS["citations"]}</strong><span>{tr('Total citations','Citas totales')}</span><small>{tr('Across all 42 search records','En los 42 registros de la búsqueda')}</small></div><div class="metric"><strong>{METRICS["h_index"]}</strong><span>{tr('h-index','Índice h')}</span><small>NASA ADS / SciXplorer</small></div><div class="metric"><strong>{len(METRICS["annual"])}</strong><span>{tr('Years covered','Años de cobertura')}</span><small>2014–2026</small></div></div>
 <figure class="chart-card"><div class="chart-header"><h3>{tr('Publications over time','Producción a lo largo del tiempo')}</h3><div class="chart-tabs js-only" role="group" aria-label="{tr('Chart series','Series del gráfico')}"><button data-chart-mode="all" aria-pressed="true">{tr('All records','Todos')}</button><button data-chart-mode="refereed" aria-pressed="false">{tr('Refereed only','Arbitrados')}</button></div></div>
 <div class="legend"><span>{tr('Refereed','Arbitrados')}</span><span class="other">{tr('Other indexed records','Otros registros indexados')}</span></div><div class="plot" aria-label="{tr('Annual publication counts, 2014 to 2026','Número anual de publicaciones, 2014 a 2026')}">{bars}</div><figcaption class="chart-caption" id="chart-caption" aria-live="polite">{tr('Select a year to inspect its publication counts.','Selecciona un año para consultar sus registros.')}</figcaption></figure>
-{render_explorer(lang, scix_data, "/")}
+<div id="scix-explorer" class="scix-link"><h3>{tr('Explore the connections.','Explora las conexiones.')}</h3><a href="https://scixplorer.org/search/concept_cloud?q=author%3A%22M.+Sucerquia%22&amp;d=astrophysics">{tr('Explore concepts, papers and collaborators in SciX','Explorar conceptos, artículos y colaboradores en SciX')} ↗</a></div>
 <p class="metric-note">{tr('Source','Fuente')}: <a href="{ESC(SCIX)}">NASA ADS / SciXplorer</a> · {tr('Retrieved 2 December 2026','Consultado el 2 de diciembre de 2026')}. {tr('Snapshot; not a live feed.','Consulta puntual; sin actualización en tiempo real.')}</p>
 <details class="methodology"><summary>{tr('Scope, methodology and accessible data table','Alcance, metodología y tabla de datos accesible')}</summary><p>{tr('Figures describe the supplied search author:"M. Sucerquia", not an ORCID-disambiguated bibliography. SciX reports 42 records, including 28 refereed records; corrections may be included. Of 355 citations, 351 are to refereed records. The total includes 56 self-citations. Counts are database-dependent and may change. The local BibTeX catalogue below is a separate export and may have different coverage.','Las cifras corresponden a la búsqueda author:"M. Sucerquia", sin desambiguación por ORCID. SciX muestra 42 registros, incluidos 28 arbitrados; pueden incluirse correcciones. De las 355 citas, 351 corresponden a registros arbitrados. El total incluye 56 autocitas. Las cifras dependen de la base de datos y pueden cambiar. El catálogo BibTeX de abajo es una exportación independiente y puede tener una cobertura distinta.')}</p>
 <table><caption>{tr('Annual records from the SciXplorer export','Registros anuales exportados de SciXplorer')}</caption><thead><tr><th scope="col">{tr('Year','Año')}</th><th scope="col">{tr('Refereed','Arbitrados')}</th><th scope="col">{tr('Other','Otros')}</th><th scope="col">Total</th></tr></thead><tbody>{table_rows}</tbody></table><a href="/assets/scix-papers-2026-12-02.csv">{tr('Download source CSV','Descargar CSV original')}</a></details>
@@ -310,7 +309,7 @@ def preview_document(body: str, lang: str) -> str:
     body = body.replace('href="/es/"', f'href="{prefix}es/index.html"')
     body = body.replace('href="/"', f'href="{prefix}index.html"')
     style = (ROOT / 'public/assets/site.css').read_text()
-    script = (ROOT / 'public/assets/site.js').read_text() + '\n' + (ROOT / 'public/assets/scix.js').read_text()
+    script = (ROOT / 'public/assets/site.js').read_text()
     return f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mario Sucerquia · Planetary dynamics</title><link rel="icon" href="{prefix}icon.svg"><style>{style}</style><script>{theme_script}</script></head><body>{body}<script>{script}</script></body></html>'''
 
 
@@ -331,7 +330,7 @@ def static_document(body: str, lang: str) -> str:
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{canonical}"><link rel="alternate" hreflang="en" href="{SITE['url']}"><link rel="alternate" hreflang="es" href="{urljoin(SITE['url'], 'es/')}"><link rel="alternate" hreflang="x-default" href="{SITE['url']}">
 <link rel="icon" type="image/svg+xml" href="{base}icon.svg"><link rel="stylesheet" href="{base}assets/site.css">
-<script>{theme_script}</script></head><body>{body}<script src="{base}assets/site.js" defer></script><script src="{base}assets/scix.js" defer></script></body></html>'''
+<script>{theme_script}</script></head><body>{body}<script src="{base}assets/site.js" defer></script></body></html>'''
 
 
 def main():
@@ -342,7 +341,6 @@ def main():
     assert sum(r['refereed'] + r['other'] for r in METRICS['annual']) == METRICS['records']
     assert sum(r['refereed'] for r in METRICS['annual']) == METRICS['refereed']
     publications = read_bibtex()
-    scix_data = prepare_data()
     generated = ROOT / 'src/generated'
     generated.mkdir(parents=True, exist_ok=True)
     assets = ROOT / 'public/assets'
@@ -356,7 +354,7 @@ def main():
         shutil.copytree(ROOT / 'public', ROOT / 'dist', dirs_exist_ok=True)
         (ROOT / 'dist/.nojekyll').write_text('')
     for lang in ('en', 'es'):
-        body = build_body(lang, publications, scix_data).replace('href="/', f'href="{SITE["base_path"]}')
+        body = build_body(lang, publications).replace('href="/', f'href="{SITE["base_path"]}')
         (generated / f'{lang}.html').write_text(body)
         if args.static:
             target = ROOT / 'dist' / ('es' if lang == 'es' else '')
