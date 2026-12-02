@@ -98,10 +98,10 @@
     if(overlay) positions.forEach((a,i)=>positions.slice(i+1).forEach(b=>{const shared=a.author.papers.filter(p=>b.author.papers.includes(p)).length;if(shared>=2)canvas.append(svgElement('line',{x1:a.x,y1:a.y,x2:b.x,y2:b.y,stroke:palette[(Number(a.author.group)-1)%palette.length],opacity:'.25','stroke-width':Math.min(3,Math.sqrt(shared))}));}));
     canvas.append(svgElement('circle',{cx:360,cy:220,r:43,fill:'var(--paper)',stroke:'var(--blue)','stroke-width':2}),svgElement('text',{x:360,y:217,'text-anchor':'middle',class:'scix-centre-label'},'M. Sucerquia'),svgElement('text',{x:360,y:237,'text-anchor':'middle',class:'scix-axis-label'},'42 '+tr('records','registros')));
     positions.forEach(({author,x,y},index)=>{
-      const radius=9+Math.sqrt(author.papers.length)*3;
+      const radius=count<=12?9+Math.sqrt(author.papers.length)*3:6+Math.sqrt(author.papers.length)*2;
       const node=svgElement('g',{class:'scix-node',transform:`translate(${x} ${y})`,'data-scix-author':author.name,'aria-label':author.name+': '+author.papers.length+' '+tr('listed papers','trabajos listados')});
       node.append(svgElement('title',{},author.name+' · '+author.papers.length),svgElement('circle',{r:radius,fill:palette[(Number(author.group)-1)%palette.length],stroke:'var(--paper)','stroke-width':2}));
-      if(count<=12 || index<6){const right=x>=360;node.append(svgElement('text',{x:right?-radius-5:radius+5,y:5,'text-anchor':right?'end':'start',class:'scix-author-label'},author.name));}
+      if(count<=12){const right=x>=360;node.append(svgElement('text',{x:right?-radius-5:radius+5,y:5,'text-anchor':right?'end':'start',class:'scix-author-label'},author.name));}
       activate(node,()=>selectAuthor(author));canvas.append(node);
     });
     document.querySelector('#scix-author-chart').replaceChildren(canvas);
